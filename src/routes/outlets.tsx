@@ -30,7 +30,7 @@ function OutletsPage() {
           {SALONS.map((salon) => (
             <article key={salon.to}>
               <Link to={salon.to} className="group block aspect-[3/4] overflow-hidden bg-beige focus-visible:outline-2 focus-visible:outline-champagne" aria-label={`Explore ${salon.title} salon`}>
-                <img src={salon.src} alt={salon.alt} className="h-full w-full object-cover transition-transform duration-700 motion-safe:group-hover:scale-[1.02]" />
+                <img src={salon.src} alt={salon.alt} className={`h-full w-full object-cover transition-transform duration-700 motion-safe:group-hover:scale-[1.02] ${salon.imagePosition}`} />
               </Link>
               <div className="mt-5">
                 <h2 className="font-display text-3xl text-noir">{salon.title}</h2>
