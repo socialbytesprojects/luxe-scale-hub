@@ -5,7 +5,7 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Book & Contact — JLD" },
-      { name: "description", content: "Reserve a chair at Jean Louis David India. Speak with our concierge or request a callback for appointments and services." },
+      { name: "description", content: "Reserve a chair at Jean Louis David India. Book your salon appointment online." },
       { property: "og:title", content: "Book & Contact — JLD" },
       { property: "og:description", content: "Reserve a chair at Jean Louis David India." },
       { property: "og:url", content: "https://jeanlouisdavid.in/contact" },
@@ -38,8 +38,8 @@ function Contact() {
       </section>
 
       <section className="bg-ivory py-24 md:py-32">
-        <div className="mx-auto max-w-[1400px] px-6 md:px-10 grid lg:grid-cols-12 gap-10 lg:gap-12">
-          <div className="lg:col-span-8">
+        <div className="mx-auto max-w-[1400px] px-6 md:px-10">
+          <div>
             <h2 className="font-display text-3xl md:text-4xl text-noir mb-10">Book an appointment</h2>
             <iframe
               title="Book an appointment with Jean Louis David"
@@ -52,14 +52,6 @@ function Contact() {
               allow="payment"
             />
           </div>
-          <aside className="lg:col-span-4 lg:sticky lg:top-32 self-start">
-            <div className="bg-noir text-ivory p-8">
-              <p className="eyebrow !text-champagne mb-4">— Concierge</p>
-              <p className="font-editorial text-xl text-ivory">Monday to Sunday · 9 AM to 10 PM</p>
-              <p className="font-display text-2xl text-champagne mt-3">+91 89517 20423</p>
-              <a href="https://wa.me/918951720423" target="_blank" rel="noopener noreferrer" className="btn-gold mt-6">WhatsApp</a>
-            </div>
-          </aside>
         </div>
       </section>
     </>
