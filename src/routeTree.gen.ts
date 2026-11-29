@@ -16,6 +16,7 @@ import { Route as AuthRouteImport } from './routes/auth'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FranchiseRouteImport } from './routes/franchise'
 import { Route as LookbookRouteImport } from './routes/lookbook'
+import { Route as OutletsRouteImport } from './routes/outlets'
 import { Route as PartnersRouteImport } from './routes/partners'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as ServicesRouteImport } from './routes/services'
@@ -57,6 +58,11 @@ const FranchiseRoute = FranchiseRouteImport.update({
 const LookbookRoute = LookbookRouteImport.update({
   id: '/lookbook',
   path: '/lookbook',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OutletsRoute = OutletsRouteImport.update({
+  id: '/outlets',
+  path: '/outlets',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PartnersRoute = PartnersRouteImport.update({
@@ -107,6 +113,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/franchise': typeof FranchiseRoute
   '/lookbook': typeof LookbookRoute
+  '/outlets': typeof OutletsRoute
   '/partners': typeof PartnersRoute
   '/reset-password': typeof ResetPasswordRoute
   '/services': typeof ServicesRoute
@@ -123,6 +130,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/franchise': typeof FranchiseRoute
   '/lookbook': typeof LookbookRoute
+  '/outlets': typeof OutletsRoute
   '/partners': typeof PartnersRoute
   '/reset-password': typeof ResetPasswordRoute
   '/services': typeof ServicesRoute
@@ -141,6 +149,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/franchise': typeof FranchiseRoute
   '/lookbook': typeof LookbookRoute
+  '/outlets': typeof OutletsRoute
   '/partners': typeof PartnersRoute
   '/reset-password': typeof ResetPasswordRoute
   '/services': typeof ServicesRoute
@@ -159,6 +168,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/franchise'
     | '/lookbook'
+    | '/outlets'
     | '/partners'
     | '/reset-password'
     | '/services'
@@ -175,6 +185,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/franchise'
     | '/lookbook'
+    | '/outlets'
     | '/partners'
     | '/reset-password'
     | '/services'
@@ -192,6 +203,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/franchise'
     | '/lookbook'
+    | '/outlets'
     | '/partners'
     | '/reset-password'
     | '/services'
@@ -210,6 +222,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   FranchiseRoute: typeof FranchiseRoute
   LookbookRoute: typeof LookbookRoute
+  OutletsRoute: typeof OutletsRoute
   PartnersRoute: typeof PartnersRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
   ServicesRoute: typeof ServicesRoute
@@ -268,6 +281,13 @@ declare module '@tanstack/react-router' {
       path: '/lookbook'
       fullPath: '/lookbook'
       preLoaderRoute: typeof LookbookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/outlets': {
+      id: '/outlets'
+      path: '/outlets'
+      fullPath: '/outlets'
+      preLoaderRoute: typeof OutletsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/partners': {
@@ -348,6 +368,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   FranchiseRoute: FranchiseRoute,
   LookbookRoute: LookbookRoute,
+  OutletsRoute: OutletsRoute,
   PartnersRoute: PartnersRoute,
   ResetPasswordRoute: ResetPasswordRoute,
   ServicesRoute: ServicesRoute,
