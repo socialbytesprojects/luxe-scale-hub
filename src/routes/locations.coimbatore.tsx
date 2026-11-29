@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import salonCoimbatore from "@/assets/salon-coimbatore.png.asset.json";
+import salonCoimbatore from "@/assets/coimbatore-exterior.webp.asset.json";
 import { SalonLocationPage } from "@/components/SalonLocationPage";
 
 export const Route = createFileRoute("/locations/coimbatore")({
@@ -22,7 +22,7 @@ function CoimbatoreSalon() {
       title="Coimbatore"
       region="Tamil Nadu"
       image={salonCoimbatore.url}
-      imageAlt="Jean Louis David salon interior in Coimbatore"
+      imageAlt="Jean Louis David salon exterior in Coimbatore"
     />
   );
 }

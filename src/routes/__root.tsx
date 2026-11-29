@@ -91,8 +91,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "JLD — India's Next Luxury Salon Destination" },
       { name: "twitter:description", content: "Jean Louis David brings 65 years of French salon heritage to India. Experience luxury hair services or partner with us to own a JLD franchise." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/41ca147c-3f08-40b7-85f6-5025157226a3/id-preview-46ef4a90--8913fd1b-a2b2-46e0-85d2-c2420d492538.lovable.app-1780645942255.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/41ca147c-3f08-40b7-85f6-5025157226a3/id-preview-46ef4a90--8913fd1b-a2b2-46e0-85d2-c2420d492538.lovable.app-1780645942255.png" },
       { name: "robots", content: "index, follow" },
     ],
     links: [
@@ -160,6 +158,7 @@ const NAV = [
   { to: "/about", label: "About" },
   { to: "/lookbook", label: "Lookbook" },
   { to: "/services", label: "Services" },
+  { to: "/outlets", label: "Outlets" },
   { to: "/partners", label: "Partners" },
   { to: "/franchise", label: "Franchise" },
   { to: "/contact", label: "Contact" },
@@ -183,9 +182,9 @@ function SiteHeader() {
       <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 md:px-10">
         <Link to="/" className="flex items-baseline gap-2">
           <span className={`font-display text-2xl tracking-wider ${scrolled ? "text-noir" : "text-ivory"}`}>JLD</span>
-          <span className={`font-display italic text-sm tracking-[0.3em] hidden sm:inline ${scrolled ? "text-brown" : "text-champagne"}`}>Jean Louis David</span>
+          <span className={`font-display italic text-sm tracking-[0.3em] hidden sm:inline xl:hidden 2xl:inline ${scrolled ? "text-brown" : "text-champagne"}`}>Jean Louis David</span>
         </Link>
-        <nav className="hidden md:flex items-center gap-10">
+        <nav className="hidden xl:flex items-center gap-5 2xl:gap-10">
           {NAV.map((n) => (
             <Link
               key={n.to}
@@ -198,19 +197,19 @@ function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden xl:flex items-center gap-3">
           <Link to="/contact" className="btn-gold !py-3 !px-6 !text-[0.65rem]">Book</Link>
         </div>
         <button
           onClick={() => setOpen((o) => !o)}
-          className={`md:hidden text-2xl ${scrolled ? "text-noir" : "text-ivory"}`}
+          className={`xl:hidden text-2xl ${scrolled ? "text-noir" : "text-ivory"}`}
           aria-label="Toggle menu"
         >
           {open ? "✕" : "☰"}
         </button>
       </div>
       {open && (
-        <div className="md:hidden bg-ivory border-t border-champagne/30 px-6 py-6">
+        <div className="xl:hidden bg-ivory border-t border-champagne/30 px-6 py-6 max-h-[calc(100dvh-100px)] overflow-y-auto">
           <nav className="flex flex-col gap-5">
             {NAV.map((n) => (
               <Link

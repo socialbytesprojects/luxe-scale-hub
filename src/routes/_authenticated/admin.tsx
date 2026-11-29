@@ -10,6 +10,10 @@ export const Route = createFileRoute("/_authenticated/admin")({
     meta: [
       { title: "Admin Dashboard — JLD" },
       { name: "description", content: "Manage appointment requests and franchise enquiries." },
+      { property: "og:title", content: "Admin Dashboard — JLD" },
+      { property: "og:description", content: "Manage JLD appointment requests and franchise enquiries." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

@@ -1,1 +1,2 @@
 - Keep salon locations on separate, shareable routes using one shared detail view, so gallery navigation stays consistent without combining locations.
+- Use the shared salon catalog for homepage and outlet listings so photos and detail links stay consistent.

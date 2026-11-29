@@ -9,6 +9,10 @@ export const Route = createFileRoute("/reset-password")({
     meta: [
       { title: "Reset Password — JLD" },
       { name: "description", content: "Set a new password for your JLD admin account." },
+      { property: "og:title", content: "Reset Password — JLD" },
+      { property: "og:description", content: "Set a new password for your JLD admin account." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

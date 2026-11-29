@@ -2,11 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import partnershipVideo from "@/assets/partnership.mp4.asset.json";
 import heroVideo from "@/assets/jld-hero.mp4.asset.json";
-import hsrExterior from "@/assets/jld-hsr-exterior.png.asset.json";
-import hsrSignageWide from "@/assets/jld-hsr-signage-wide.png.asset.json";
-import hsrSignagePortrait from "@/assets/jld-hsr-signage-portrait.png.asset.json";
-import salonCoimbatore from "@/assets/salon-coimbatore.png.asset.json";
-import salonThrissur from "@/assets/salon-thrissur.png.asset.json";
+import { SALONS } from "@/lib/salons";
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
@@ -313,11 +309,7 @@ function SummerCollection() {
 }
 
 /* ─────────────────────  HSR LAYOUT SALON  ───────────────────── */
-const HSR_SALON_IMAGES = [
-  { src: hsrExterior.url, alt: "Jean Louis David salon exterior at HSR Layout, Bengaluru", title: "HSR Layout", region: "Bengaluru", to: "/locations/hsr-layout" as const, imagePosition: "object-center" },
-  { src: salonThrissur.url, alt: "Jean Louis David salon interior in Thrissur, Kerala", title: "Thrissur", region: "Kerala", to: "/locations/thrissur" as const, imagePosition: "object-center" },
-  { src: salonCoimbatore.url, alt: "Jean Louis David salon interior in Coimbatore", title: "Coimbatore", region: "Tamil Nadu", to: "/locations/coimbatore" as const, imagePosition: "object-center" },
-];
+const HSR_SALON_IMAGES = SALONS;
 
 function SalonGallery() {
   return (

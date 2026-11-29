@@ -8,6 +8,10 @@ export const Route = createFileRoute("/auth")({
     meta: [
       { title: "Admin Sign In — JLD" },
       { name: "description", content: "Secure admin sign in for JLD website managers." },
+      { property: "og:title", content: "Admin Sign In — JLD" },
+      { property: "og:description", content: "Secure admin sign in for JLD website managers." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),
