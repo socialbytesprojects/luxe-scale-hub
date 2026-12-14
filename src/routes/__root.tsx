@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Toaster } from "@/components/ui/sonner";
 import { supabase } from "@/integrations/supabase/client";
+import { getAnalyticsId } from "@/lib/analytics.functions";
 
 function NotFoundComponent() {
   return (
@@ -76,7 +77,16 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
+  loader: () => getAnalyticsId(),
+  head: ({ loaderData }) => ({
+    scripts: loaderData?.id
+      ? [
+          { src: `https://www.googletagmanager.com/gtag/js?id=${loaderData.id}`, async: true },
+          {
+            children: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('set','developer_id.dZjgwMW',true);gtag('js',new Date());gtag('config','${loaderData.id}');`,
+          },
+        ]
+      : [],
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
