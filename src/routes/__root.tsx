@@ -92,6 +92,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "JLD — India's Next Luxury Salon Destination" },
       { name: "twitter:description", content: "Jean Louis David brings 65 years of French salon heritage to India. Experience luxury hair services or partner with us to own a JLD franchise." },
       { name: "robots", content: "index, follow" },
+      { name: "google-site-verification", content: "wSJkRKz3ShwsdWC8zlf0WXTiT1A4bOnyUd6hjRG5nb0" },
     ],
     links: [
       {
