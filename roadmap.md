@@ -9,3 +9,4 @@
 - [x] Apply spreadsheet SEO titles and descriptions to all 11 listed pages.
 - [x] Add a separate Bangalore landing page with all supplied content and the homepage’s visual style.
 - [x] Verify the Bangalore page, booking links, FAQs, and mobile layout.
+- [x] Redesign Bangalore Sections 3 onward with cards and grids; verify desktop and mobile.

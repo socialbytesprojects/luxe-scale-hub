@@ -91,7 +91,7 @@ function LocationCards({ section }: { section: Section }) {
   return <>
     <Copy lines={section.body.slice(0, 1)} />
     <div className="mt-12 grid gap-10 md:grid-cols-3 md:gap-6">
-      {SALONS.map((salon, i) => <article key={salon.to}>
+      {SALONS.map((salon, i) => <article key={salon.to} className="border border-champagne/30 bg-ivory p-4 md:p-5">
         <Link to={salon.to} aria-label={`Explore ${salon.title} salon`} className="block aspect-[3/4] overflow-hidden bg-beige">
           <img src={salon.src} alt={salon.alt} loading="lazy" className={`h-full w-full object-cover ${salon.imagePosition}`} />
         </Link>
@@ -104,26 +104,60 @@ function LocationCards({ section }: { section: Section }) {
   </>;
 }
 
+function EditorialCards({ section }: { section: Section }) {
+  const intro: string[] = [];
+  const ending: string[] = [];
+  const cards: { title: string; body: string }[] = [];
+  if (section.id === 3 || section.id === 4) {
+    intro.push(...section.body.slice(0, 2));
+    for (let i = 2; i < section.body.length; i += 2) {
+      const heading = section.body[i];
+      if (heading) cards.push({ title: heading.replace(/^\d+\. /, ""), body: section.body[i + 1] ?? "" });
+    }
+  } else {
+    for (const line of section.body) {
+      if (line.startsWith("- ")) {
+        const text = line.slice(2);
+        const separator = text.indexOf(": ");
+        cards.push({ title: separator < 0 ? text : text.slice(0, separator), body: separator < 0 ? "" : text.slice(separator + 2) });
+      } else if (cards.length) ending.push(line);
+      else intro.push(line);
+    }
+  }
+  return <>
+    <div className="max-w-4xl"><Copy lines={intro} /></div>
+    <div data-testid={`section-${section.id}-cards`} className={`mt-10 grid gap-5 sm:grid-cols-2 ${section.id === 8 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+      {cards.map((card, i) => <article key={card.title} className={`flex flex-col border border-champagne/35 p-7 md:p-8 ${section.id % 2 === 0 ? "bg-beige" : "bg-ivory"}`}>
+        <span className="eyebrow !text-champagne mb-6">{String(i + 1).padStart(2, "0")}</span>
+        <h3 className="font-display text-2xl md:text-3xl leading-tight">{card.title}</h3>
+        {card.body && <p className="mt-5 font-editorial text-xl leading-relaxed text-noir/85">{card.body}</p>}
+      </article>)}
+    </div>
+    {ending.length > 0 && <div className="mt-8 max-w-4xl"><Copy lines={ending} /></div>}
+    <Actions labels={section.ctas} />
+  </>;
+}
+
 function PageSection({ section }: { section: Section }) {
   const dark = section.id === 11;
   const split = section.id === 2 || section.id === 6;
   const image = section.id === 6 ? SALONS[0].src : "/brand-slides/slide-11.jpg";
-  return <section className={`${dark ? "bg-noir text-ivory" : section.id % 2 === 0 ? "bg-ivory text-noir" : "bg-beige text-noir"} py-20 md:py-28`}>
+  return <section id={`section-${section.id}`} className={`${dark ? "bg-noir text-ivory" : section.id % 2 === 0 ? "bg-ivory text-noir" : "bg-beige text-noir"} py-20 md:py-28`}>
     <div className="mx-auto max-w-[1400px] px-6 md:px-10">
       <div className="max-w-4xl mb-10 md:mb-14">
         {section.eyebrow && <p className={`eyebrow mb-5 ${dark ? "!text-champagne" : ""}`}>— {section.eyebrow}</p>}
         <h2 className="font-display text-3xl md:text-5xl leading-[1.08]">{section.title}</h2>
       </div>
-      {section.id === 7 ? <LocationCards section={section} /> : section.id === 10 ? (
-        <Accordion type="single" collapsible className="max-w-5xl">
-          {section.body.filter((_, i) => i % 2 === 0).map((question, i) => <AccordionItem key={question} value={`faq-${i}`} className="border-champagne/40">
+      {[3, 4, 5, 8].includes(section.id) ? <EditorialCards section={section} /> : section.id === 7 ? <LocationCards section={section} /> : section.id === 10 ? (
+        <Accordion type="single" collapsible className="grid gap-4 lg:grid-cols-2 items-start">
+          {section.body.filter((_, i) => i % 2 === 0).map((question, i) => <AccordionItem key={question} value={`faq-${i}`} className="border border-champagne/40 bg-beige px-6">
             <AccordionTrigger className="font-editorial text-xl md:text-2xl py-6">{question.replace(/^\d+\. /, "")}</AccordionTrigger>
             <AccordionContent className="font-editorial text-xl leading-relaxed text-noir/85">{section.body[i * 2 + 1]}</AccordionContent>
           </AccordionItem>)}
         </Accordion>
       ) : <>
         <div className={split ? "grid gap-10 lg:grid-cols-2 lg:gap-16 items-start" : "max-w-5xl"}>
-          <Copy lines={section.body} />
+          {section.id === 6 ? <div><Copy lines={section.body.filter((line) => !line.startsWith("- ") && line !== "Why Visit Our Bangalore Salon?")} /><h3 className="mt-8 font-display text-2xl">Why Visit Our Bangalore Salon?</h3><div className="mt-5 grid gap-3 sm:grid-cols-2">{section.body.filter((line) => line.startsWith("- ")).map((line) => <p key={line} className="border border-champagne/35 bg-beige p-5 font-editorial text-xl">{line.slice(2)}</p>)}</div></div> : <Copy lines={section.body} />}
           {split && <img src={image} alt={section.id === 6 ? SALONS[0].alt : "Jean Louis David French hairdressing heritage"} loading="lazy" className={`w-full bg-beige object-cover ${section.id === 6 ? "aspect-[3/4]" : "aspect-video"}`} />}
         </div>
         {section.id === 9 && <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{[1, 3, 8, 9, 12, 13].map((n, i) => (
