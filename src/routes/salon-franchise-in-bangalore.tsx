@@ -173,7 +173,7 @@ function PageSection({ section }: { section: Section }) {
 
 function BangalorePage() {
   return <>
-    {content.sections.map((section) => section.id === 1 ? <BangaloreHero key={section.id} section={section} /> : <PageSection key={section.id} section={section} />)}
+    {content.sections.filter((section) => section.id !== 5).map((section) => section.id === 1 ? <BangaloreHero key={section.id} section={section} /> : <PageSection key={section.id} section={section} />)}
     <section className="bg-beige py-12"><p className="mx-auto max-w-[1400px] px-6 md:px-10 font-editorial text-lg leading-relaxed text-noir/80">{content.footer}</p></section>
   </>;
 }
