@@ -4,12 +4,14 @@ import { SALONS } from "@/lib/salons";
 export const Route = createFileRoute("/outlets")({
   head: () => ({
     meta: [
-      { title: "Our Outlets — Jean Louis David India" },
-      { name: "description", content: "Find Jean Louis David salons in HSR Layout, Bengaluru, Thrissur, Kerala and Coimbatore, Tamil Nadu." },
-      { property: "og:title", content: "Our Outlets — Jean Louis David India" },
-      { property: "og:description", content: "Explore our salons in Bengaluru, Thrissur and Coimbatore and book your next appointment." },
+      { title: "Salon Locations in India | Jean Louis David" },
+      { name: "description", content: "Find Jean Louis David luxury salon locations in India. Explore our salons in Bengaluru, Thrissur and Coimbatore and book your next salon appointment." },
+      { property: "og:title", content: "Salon Locations in India | Jean Louis David" },
+      { property: "og:description", content: "Find Jean Louis David luxury salon locations in India. Explore our salons in Bengaluru, Thrissur and Coimbatore and book your next salon appointment." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Salon Locations in India | Jean Louis David" },
+      { name: "twitter:description", content: "Find Jean Louis David luxury salon locations in India. Explore our salons in Bengaluru, Thrissur and Coimbatore and book your next salon appointment." },
     ],
     links: [{ rel: "canonical", href: "https://jeanlouisdavid.in/outlets" }],
   }),

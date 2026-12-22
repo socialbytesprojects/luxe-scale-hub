@@ -4,15 +4,15 @@ import { useState } from "react";
 export const Route = createFileRoute("/lookbook")({
   head: () => ({
     meta: [
-      { title: "Lookbook — JLD" },
-      { name: "description", content: "Explore signature Jean Louis David looks — cuts for women, men, colour, gloss, curly, coily and sculpted styles." },
-      { property: "og:title", content: "Lookbook — JLD" },
-      { property: "og:description", content: "A curated gallery of signature looks across every texture, length, and tone." },
+      { title: "Haircut & Hairstyle Lookbook | Jean Louis David India" },
+      { name: "description", content: "Explore the Jean Louis David hairstyle lookbook featuring women's haircuts, men's grooming, hair colour, balayage and contemporary styles. Find inspiration for your next salon visit." },
+      { property: "og:title", content: "Haircut & Hairstyle Lookbook | Jean Louis David India" },
+      { property: "og:description", content: "Explore the Jean Louis David hairstyle lookbook featuring women's haircuts, men's grooming, hair colour, balayage and contemporary styles. Find inspiration for your next salon visit." },
       { property: "og:url", content: "https://jeanlouisdavid.in/lookbook" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Lookbook — JLD" },
-      { name: "twitter:description", content: "A curated gallery of signature looks across every texture, length, and tone." },
+      { name: "twitter:title", content: "Haircut & Hairstyle Lookbook | Jean Louis David India" },
+      { name: "twitter:description", content: "Explore the Jean Louis David hairstyle lookbook featuring women's haircuts, men's grooming, hair colour, balayage and contemporary styles. Find inspiration for your next salon visit." },
     ],
     links: [
       { rel: "canonical", href: "https://jeanlouisdavid.in/lookbook" },

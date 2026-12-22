@@ -5,12 +5,14 @@ import { SalonLocationPage } from "@/components/SalonLocationPage";
 export const Route = createFileRoute("/locations/hsr-layout")({
   head: () => ({
     meta: [
-      { title: "HSR Layout Salon — JLD Bengaluru" },
-      { name: "description", content: "Visit Jean Louis David at HSR Layout, Bengaluru. Find the salon address and plan your appointment." },
-      { property: "og:title", content: "HSR Layout Salon — JLD Bengaluru" },
-      { property: "og:description", content: "Visit Jean Louis David at HSR Layout, Bengaluru." },
+      { title: "Luxury Hair Salon in HSR Layout, Bengaluru | Jean Louis David" },
+      { name: "description", content: "Visit Jean Louis David in HSR Layout, Bengaluru, for premium haircuts, hair colour, styling and professional hair treatments. Book your salon appointment today." },
+      { property: "og:title", content: "Luxury Hair Salon in HSR Layout, Bengaluru | Jean Louis David" },
+      { property: "og:description", content: "Visit Jean Louis David in HSR Layout, Bengaluru, for premium haircuts, hair colour, styling and professional hair treatments. Book your salon appointment today." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Luxury Hair Salon in HSR Layout, Bengaluru | Jean Louis David" },
+      { name: "twitter:description", content: "Visit Jean Louis David in HSR Layout, Bengaluru, for premium haircuts, hair colour, styling and professional hair treatments. Book your salon appointment today." },
     ],
   }),
   component: HsrLayoutSalon,

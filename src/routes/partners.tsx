@@ -3,15 +3,15 @@ import { createFileRoute } from "@tanstack/react-router";
 export const Route = createFileRoute("/partners")({
   head: () => ({
     meta: [
-      { title: "Partners — JLD" },
-      { name: "description", content: "The brands, products and partners we work with at Jean Louis David." },
-      { property: "og:title", content: "Partners — JLD" },
-      { property: "og:description", content: "The brands, products and partners we work with at Jean Louis David." },
+      { title: "Our Professional Haircare Partners | Jean Louis David" },
+      { name: "description", content: "Discover the professional haircare brands and industry partners associated with Jean Louis David. Learn about the products and expertise behind our premium salon experience." },
+      { property: "og:title", content: "Our Professional Haircare Partners | Jean Louis David" },
+      { property: "og:description", content: "Discover the professional haircare brands and industry partners associated with Jean Louis David. Learn about the products and expertise behind our premium salon experience." },
       { property: "og:url", content: "https://jeanlouisdavid.in/partners" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Partners — JLD" },
-      { name: "twitter:description", content: "The brands, products and partners we work with at Jean Louis David." },
+      { name: "twitter:title", content: "Our Professional Haircare Partners | Jean Louis David" },
+      { name: "twitter:description", content: "Discover the professional haircare brands and industry partners associated with Jean Louis David. Learn about the products and expertise behind our premium salon experience." },
     ],
     links: [
       { rel: "canonical", href: "https://jeanlouisdavid.in/partners" },

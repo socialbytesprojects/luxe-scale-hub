@@ -5,12 +5,14 @@ import { SalonLocationPage } from "@/components/SalonLocationPage";
 export const Route = createFileRoute("/locations/thrissur")({
   head: () => ({
     meta: [
-      { title: "Thrissur Salon — JLD Kerala" },
-      { name: "description", content: "Visit the Jean Louis David salon in Thrissur, Kerala. Find the location and plan your appointment." },
-      { property: "og:title", content: "Thrissur Salon — JLD Kerala" },
-      { property: "og:description", content: "Visit the Jean Louis David salon in Thrissur, Kerala." },
+      { title: "Luxury Hair Salon in Thrissur, Kerala | Jean Louis David" },
+      { name: "description", content: "Experience premium hair salon services at Jean Louis David, Thrissur. Discover professional haircuts, styling, hair colour and haircare treatments. Book an appointment today." },
+      { property: "og:title", content: "Luxury Hair Salon in Thrissur, Kerala | Jean Louis David" },
+      { property: "og:description", content: "Experience premium hair salon services at Jean Louis David, Thrissur. Discover professional haircuts, styling, hair colour and haircare treatments. Book an appointment today." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Luxury Hair Salon in Thrissur, Kerala | Jean Louis David" },
+      { name: "twitter:description", content: "Experience premium hair salon services at Jean Louis David, Thrissur. Discover professional haircuts, styling, hair colour and haircare treatments. Book an appointment today." },
     ],
   }),
   component: ThrissurSalon,

@@ -29,15 +29,15 @@ const localBusinessSchema = {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "JLD — India's Next Luxury Salon Destination" },
-      { name: "description", content: "A house of beauty rooted in 65 years of French heritage. Experience luxury hair, colour and styling — and partner with a brand built for scale." },
-      { property: "og:title", content: "JLD — Luxury Salon House" },
-      { property: "og:description", content: "Experience beauty. Own the brand." },
+      { title: "Luxury Hair Salon in India | Jean Louis David" },
+      { name: "description", content: "Discover Jean Louis David, a French luxury salon brand in India. Experience premium haircuts, styling, hair colour and professional hair treatments." },
+      { property: "og:title", content: "Luxury Hair Salon in India | Jean Louis David" },
+      { property: "og:description", content: "Discover Jean Louis David, a French luxury salon brand in India. Experience premium haircuts, styling, hair colour and professional hair treatments." },
       { property: "og:url", content: "https://jeanlouisdavid.in/" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "JLD — Luxury Salon House" },
-      { name: "twitter:description", content: "Experience beauty. Own the brand." },
+      { name: "twitter:title", content: "Luxury Hair Salon in India | Jean Louis David" },
+      { name: "twitter:description", content: "Discover Jean Louis David, a French luxury salon brand in India. Experience premium haircuts, styling, hair colour and professional hair treatments." },
     ],
     links: [{ rel: "canonical", href: "https://jeanlouisdavid.in/" }],
     scripts: [{ type: "application/ld+json", children: JSON.stringify(localBusinessSchema) }],

@@ -5,15 +5,15 @@ import nitinImg from "@/assets/nitin.png.asset.json";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — JLD" },
-      { name: "description", content: "65 years of French salon heritage, reimagined for India. The story, the founders, and the philosophy behind Jean Louis David." },
-      { property: "og:title", content: "About — JLD" },
-      { property: "og:description", content: "A modern beauty house rooted in French craft." },
+      { title: "About Jean Louis David | French Luxury Salon Heritage" },
+      { name: "description", content: "Discover the story of Jean Louis David, a French salon brand established in Paris in 1961. Explore its heritage, expertise and vision for luxury haircare in India." },
+      { property: "og:title", content: "About Jean Louis David | French Luxury Salon Heritage" },
+      { property: "og:description", content: "Discover the story of Jean Louis David, a French salon brand established in Paris in 1961. Explore its heritage, expertise and vision for luxury haircare in India." },
       { property: "og:url", content: "https://jeanlouisdavid.in/about" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "About — JLD" },
-      { name: "twitter:description", content: "A modern beauty house rooted in French craft." },
+      { name: "twitter:title", content: "About Jean Louis David | French Luxury Salon Heritage" },
+      { name: "twitter:description", content: "Discover the story of Jean Louis David, a French salon brand established in Paris in 1961. Explore its heritage, expertise and vision for luxury haircare in India." },
     ],
     links: [
       { rel: "canonical", href: "https://jeanlouisdavid.in/about" },

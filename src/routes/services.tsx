@@ -4,15 +4,15 @@ import { useEffect, useState } from "react";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — JLD" },
-      { name: "description", content: "The full JLD menu — haircuts, colour, Kérastase rituals, texture, treatments, styling and grooming — with pricing across artist tiers." },
-      { property: "og:title", content: "Services — JLD" },
-      { property: "og:description", content: "The full JLD menu — haircuts, colour, rituals, texture and grooming." },
+      { title: "Hair Salon Services & Treatments | Jean Louis David India" },
+      { name: "description", content: "Explore premium salon services at Jean Louis David, including haircuts, hair colour, balayage, styling, Kerastase rituals, hair spa and professional hair repair treatments." },
+      { property: "og:title", content: "Hair Salon Services & Treatments | Jean Louis David India" },
+      { property: "og:description", content: "Explore premium salon services at Jean Louis David, including haircuts, hair colour, balayage, styling, Kerastase rituals, hair spa and professional hair repair treatments." },
       { property: "og:url", content: "https://jeanlouisdavid.in/services" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Services — JLD" },
-      { name: "twitter:description", content: "The full JLD menu — haircuts, colour, rituals, texture and grooming." },
+      { name: "twitter:title", content: "Hair Salon Services & Treatments | Jean Louis David India" },
+      { name: "twitter:description", content: "Explore premium salon services at Jean Louis David, including haircuts, hair colour, balayage, styling, Kerastase rituals, hair spa and professional hair repair treatments." },
     ],
     links: [
       { rel: "canonical", href: "https://jeanlouisdavid.in/services" },

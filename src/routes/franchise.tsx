@@ -8,15 +8,15 @@ const brandSlide = (n: number) => `/brand-slides/slide-${String(n).padStart(2, "
 export const Route = createFileRoute("/franchise")({
   head: () => ({
     meta: [
-      { title: "Franchise — JLD" },
-      { name: "description", content: "Own a Jean Louis David salon in India. Turnkey setup, FOCO & FOFO models, end-to-end marketing and accounting support, and 65 years of French salon heritage." },
-      { property: "og:title", content: "Franchise — JLD" },
-      { property: "og:description", content: "Partner with a brand built for scale." },
+      { title: "Salon Franchise Opportunities in India | Jean Louis David" },
+      { name: "description", content: "Explore Jean Louis David salon franchise opportunities in India. Partner with an established French luxury salon brand and benefit from operational, marketing and training support." },
+      { property: "og:title", content: "Salon Franchise Opportunities in India | Jean Louis David" },
+      { property: "og:description", content: "Explore Jean Louis David salon franchise opportunities in India. Partner with an established French luxury salon brand and benefit from operational, marketing and training support." },
       { property: "og:url", content: "https://jeanlouisdavid.in/franchise" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Franchise — JLD" },
-      { name: "twitter:description", content: "Own a Jean Louis David salon in India." },
+      { name: "twitter:title", content: "Salon Franchise Opportunities in India | Jean Louis David" },
+      { name: "twitter:description", content: "Explore Jean Louis David salon franchise opportunities in India. Partner with an established French luxury salon brand and benefit from operational, marketing and training support." },
     ],
     links: [
       { rel: "canonical", href: "https://jeanlouisdavid.in/franchise" },

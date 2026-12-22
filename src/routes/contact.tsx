@@ -4,15 +4,15 @@ import interiorCafe from "@/assets/interior-cafe.jpg";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Book & Contact — JLD" },
-      { name: "description", content: "Reserve a chair at Jean Louis David India. Book your salon appointment online." },
-      { property: "og:title", content: "Book & Contact — JLD" },
-      { property: "og:description", content: "Reserve a chair at Jean Louis David India." },
+      { title: "Book a Salon Appointment | Jean Louis David India" },
+      { name: "description", content: "Book your salon appointment with Jean Louis David India. Contact our team to experience premium haircuts, styling, hair colour and professional salon treatments." },
+      { property: "og:title", content: "Book a Salon Appointment | Jean Louis David India" },
+      { property: "og:description", content: "Book your salon appointment with Jean Louis David India. Contact our team to experience premium haircuts, styling, hair colour and professional salon treatments." },
       { property: "og:url", content: "https://jeanlouisdavid.in/contact" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Book & Contact — JLD" },
-      { name: "twitter:description", content: "Reserve a chair at Jean Louis David India." },
+      { name: "twitter:title", content: "Book a Salon Appointment | Jean Louis David India" },
+      { name: "twitter:description", content: "Book your salon appointment with Jean Louis David India. Contact our team to experience premium haircuts, styling, hair colour and professional salon treatments." },
     ],
     links: [
       { rel: "canonical", href: "https://jeanlouisdavid.in/contact" },
