@@ -157,7 +157,7 @@ function PageSection({ section }: { section: Section }) {
         </Accordion>
       ) : <>
         <div className={split ? "grid gap-10 lg:grid-cols-2 lg:gap-16 items-start" : "max-w-5xl"}>
-          {section.id === 6 ? <div><Copy lines={section.body.filter((line) => !line.startsWith("- ") && line !== "Why Visit Our Bangalore Salon?")} /><div className="mt-8 border border-champagne/35 bg-beige p-7"><h3 className="font-display text-2xl">Why Visit Our Bangalore Salon?</h3><ul className="mt-5 list-disc pl-5 space-y-4 font-editorial text-xl marker:text-champagne">{section.body.filter((line) => line.startsWith("- ")).map((line) => <li key={line}>{line.slice(2)}</li>)}</ul></div></div> : <Copy lines={section.body} />}
+          {section.id === 6 ? <Copy lines={section.body.filter((line) => !line.startsWith("- ") && line !== "Why Visit Our Bangalore Salon?")} /> : <Copy lines={section.body} />}
           {split && <img src={image} alt={section.id === 6 ? SALONS[0].alt : "Jean Louis David French hairdressing heritage"} loading="lazy" className={`w-full bg-beige object-cover ${section.id === 6 ? "aspect-[3/4]" : "aspect-video"}`} />}
         </div>
         {section.id === 9 && <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{[1, 3, 8, 9, 12, 13].map((n, i) => (
