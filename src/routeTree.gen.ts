@@ -19,6 +19,7 @@ import { Route as LookbookRouteImport } from './routes/lookbook'
 import { Route as OutletsRouteImport } from './routes/outlets'
 import { Route as PartnersRouteImport } from './routes/partners'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as SalonFranchiseInBangaloreRouteImport } from './routes/salon-franchise-in-bangalore'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/admin'
@@ -75,6 +76,12 @@ const ResetPasswordRoute = ResetPasswordRouteImport.update({
   path: '/reset-password',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SalonFranchiseInBangaloreRoute =
+  SalonFranchiseInBangaloreRouteImport.update({
+    id: '/salon-franchise-in-bangalore',
+    path: '/salon-franchise-in-bangalore',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ServicesRoute = ServicesRouteImport.update({
   id: '/services',
   path: '/services',
@@ -116,6 +123,7 @@ export interface FileRoutesByFullPath {
   '/outlets': typeof OutletsRoute
   '/partners': typeof PartnersRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/salon-franchise-in-bangalore': typeof SalonFranchiseInBangaloreRoute
   '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/admin': typeof AuthenticatedAdminRoute
@@ -133,6 +141,7 @@ export interface FileRoutesByTo {
   '/outlets': typeof OutletsRoute
   '/partners': typeof PartnersRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/salon-franchise-in-bangalore': typeof SalonFranchiseInBangaloreRoute
   '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/admin': typeof AuthenticatedAdminRoute
@@ -152,6 +161,7 @@ export interface FileRoutesById {
   '/outlets': typeof OutletsRoute
   '/partners': typeof PartnersRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/salon-franchise-in-bangalore': typeof SalonFranchiseInBangaloreRoute
   '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/_authenticated/admin': typeof AuthenticatedAdminRoute
@@ -171,6 +181,7 @@ export interface FileRouteTypes {
     | '/outlets'
     | '/partners'
     | '/reset-password'
+    | '/salon-franchise-in-bangalore'
     | '/services'
     | '/sitemap.xml'
     | '/admin'
@@ -188,6 +199,7 @@ export interface FileRouteTypes {
     | '/outlets'
     | '/partners'
     | '/reset-password'
+    | '/salon-franchise-in-bangalore'
     | '/services'
     | '/sitemap.xml'
     | '/admin'
@@ -206,6 +218,7 @@ export interface FileRouteTypes {
     | '/outlets'
     | '/partners'
     | '/reset-password'
+    | '/salon-franchise-in-bangalore'
     | '/services'
     | '/sitemap.xml'
     | '/_authenticated/admin'
@@ -225,6 +238,7 @@ export interface RootRouteChildren {
   OutletsRoute: typeof OutletsRoute
   PartnersRoute: typeof PartnersRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
+  SalonFranchiseInBangaloreRoute: typeof SalonFranchiseInBangaloreRoute
   ServicesRoute: typeof ServicesRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   LocationsCoimbatoreRoute: typeof LocationsCoimbatoreRoute
@@ -304,6 +318,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResetPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/salon-franchise-in-bangalore': {
+      id: '/salon-franchise-in-bangalore'
+      path: '/salon-franchise-in-bangalore'
+      fullPath: '/salon-franchise-in-bangalore'
+      preLoaderRoute: typeof SalonFranchiseInBangaloreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services': {
       id: '/services'
       path: '/services'
@@ -371,6 +392,7 @@ const rootRouteChildren: RootRouteChildren = {
   OutletsRoute: OutletsRoute,
   PartnersRoute: PartnersRoute,
   ResetPasswordRoute: ResetPasswordRoute,
+  SalonFranchiseInBangaloreRoute: SalonFranchiseInBangaloreRoute,
   ServicesRoute: ServicesRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   LocationsCoimbatoreRoute: LocationsCoimbatoreRoute,

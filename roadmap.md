@@ -7,3 +7,5 @@
 - [x] Remove the contact concierge section and expand the booking area.
 - [x] Shift homepage and Outlets Coimbatore photos another 35 pixels left and verify.
 - [x] Apply spreadsheet SEO titles and descriptions to all 11 listed pages.
+- [x] Add a separate Bangalore landing page with all supplied content and the homepage’s visual style.
+- [x] Verify the Bangalore page, booking links, FAQs, and mobile layout.
