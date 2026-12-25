@@ -225,7 +225,7 @@
       "@context": "https://schema.org",
       "@type": "BeautySalon",
       "@id": "https://jeanlouisdavid.in/locations/thrissur#salon",
-      "name": "Jean Louis David — Thrissur",
+      "name": "Thrissur Salon — JLD Kerala",
       "url": "https://jeanlouisdavid.in/locations/thrissur",
       "parentOrganization": {
         "@id": "https://jeanlouisdavid.in/#organization"
@@ -237,7 +237,8 @@
         "addressRegion": "KL",
         "addressCountry": "IN"
       },
-      "keywords": "best luxury salon in India, French salon in India"
+      "email": "info@jeanlouisdavid.in",
+      "keywords": "best luxury salon in India, French salon in India, luxury hair salon Thrissur"
     },
     "/locations/hsr-layout": {
       "@context": "https://schema.org",
