@@ -1,9 +1,14 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute } from "@tanstack/react-router";
 import hsrExterior from "@/assets/jld-hsr-exterior.png.asset.json";
 import { SalonLocationPage } from "@/components/SalonLocationPage";
 
 export const Route = createFileRoute("/locations/hsr-layout")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(schemaMatrix.pages["/locations/hsr-layout"]) },
+      { type: "application/ld+json", children: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeanlouisdavid.in/"}, {"@type": "ListItem", "position": 2, "name": "HSR Layout, Bengaluru", "item": "https://jeanlouisdavid.in/locations/hsr-layout"}], "keywords": "best luxury salon in India, French salon in India", "@id": "https://jeanlouisdavid.in/locations/hsr-layout#breadcrumb"}) },
+    ],
     meta: [
       { title: "Luxury Hair Salon in HSR Layout, Bengaluru | Jean Louis David" },
       { name: "description", content: "Visit Jean Louis David in HSR Layout, Bengaluru, for premium haircuts, hair colour, styling and professional hair treatments. Book your salon appointment today." },

@@ -1,9 +1,14 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import sonniyaImg from "@/assets/sonniya.png.asset.json";
 import nitinImg from "@/assets/nitin.png.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(schemaMatrix.pages["/about"]) },
+      { type: "application/ld+json", children: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeanlouisdavid.in/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://jeanlouisdavid.in/about"}], "keywords": "best luxury salon in India, French salon in India", "@id": "https://jeanlouisdavid.in/about#breadcrumb"}) },
+    ],
     meta: [
       { title: "About Jean Louis David | French Luxury Salon Heritage" },
       { name: "description", content: "Discover the story of Jean Louis David, a French salon brand established in Paris in 1961. Explore its heritage, expertise and vision for luxury haircare in India." },

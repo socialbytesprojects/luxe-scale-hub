@@ -1,0 +1,282 @@
+{
+  "siteWide": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://jeanlouisdavid.in/#organization",
+        "name": "Jean Louis David India",
+        "alternateName": "JLD",
+        "url": "https://jeanlouisdavid.in/",
+        "email": "info@jeanlouisdavid.in",
+        "telephone": "+91-89517-20423",
+        "foundingDate": "1961",
+        "description": "Luxury French hair and beauty salon brand in India offering haircuts, Kérastase rituals, hair colour, styling, treatments, wellness, and franchise opportunities.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Site No 2026, 1st Sector, 5th Cross, 27th Main Road, HSR Layout",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "KA",
+          "postalCode": "560102",
+          "addressCountry": "IN"
+        },
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Sonniya Sharma"
+          },
+          {
+            "@type": "Person",
+            "name": "Nitin Sharma"
+          }
+        ],
+        "keywords": "best luxury salon in India, French salon in India"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://jeanlouisdavid.in/#website",
+        "url": "https://jeanlouisdavid.in/",
+        "name": "JLD — Jean Louis David India",
+        "publisher": {
+          "@id": "https://jeanlouisdavid.in/#organization"
+        },
+        "inLanguage": "en-IN"
+      }
+    ]
+  },
+  "pages": {
+    "/": {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://jeanlouisdavid.in/#webpage",
+      "url": "https://jeanlouisdavid.in/",
+      "name": "JLD — India's Next Luxury Salon Destination",
+      "isPartOf": {
+        "@id": "https://jeanlouisdavid.in/#website"
+      },
+      "about": {
+        "@id": "https://jeanlouisdavid.in/#organization"
+      },
+      "inLanguage": "en-IN",
+      "keywords": "best luxury salon in India, French salon in India"
+    },
+    "/about": {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "@id": "https://jeanlouisdavid.in/about#webpage",
+      "url": "https://jeanlouisdavid.in/about",
+      "name": "About — JLD - Jean Louis David",
+      "isPartOf": {
+        "@id": "https://jeanlouisdavid.in/#website"
+      },
+      "mainEntity": {
+        "@id": "https://jeanlouisdavid.in/#organization"
+      },
+      "keywords": "best luxury salon in India, French salon in India"
+    },
+    "/services": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "https://jeanlouisdavid.in/services#webpage",
+      "url": "https://jeanlouisdavid.in/services",
+      "name": "Services — JLD - Jean Louis David",
+      "isPartOf": {
+        "@id": "https://jeanlouisdavid.in/#website"
+      },
+      "mainEntity": {
+        "@type": "OfferCatalog",
+        "name": "JLD Salon Services",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Haircuts",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Men — Signature Haircut",
+                  "provider": {
+                    "@id": "https://jeanlouisdavid.in/#organization"
+                  }
+                },
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "INR",
+                  "minPrice": 1200,
+                  "maxPrice": 2400
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Women — Haircut (Short to Long)",
+                  "provider": {
+                    "@id": "https://jeanlouisdavid.in/#organization"
+                  }
+                },
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "INR",
+                  "minPrice": 1800,
+                  "maxPrice": 5300
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Kérastase Rituals",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Fusio-Dose Ritual",
+                  "provider": {
+                    "@id": "https://jeanlouisdavid.in/#organization"
+                  }
+                },
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "INR",
+                  "minPrice": 3550,
+                  "maxPrice": 4240
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Hair Colour",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Balayage / Ombré / Sombré",
+                  "provider": {
+                    "@id": "https://jeanlouisdavid.in/#organization"
+                  }
+                },
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "INR",
+                  "minPrice": 6700,
+                  "maxPrice": 12400
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "keywords": "best luxury salon in India, French salon in India"
+    },
+    "/lookbook": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "https://jeanlouisdavid.in/lookbook#webpage",
+      "url": "https://jeanlouisdavid.in/lookbook",
+      "name": "Lookbook — JLD - Jean Louis David",
+      "description": "Editorial hair cuts, colour, gloss, and styling looks from Jean Louis David India.",
+      "isPartOf": {
+        "@id": "https://jeanlouisdavid.in/#website"
+      },
+      "publisher": {
+        "@id": "https://jeanlouisdavid.in/#organization"
+      },
+      "keywords": "best luxury salon in India, French salon in India"
+    },
+    "/franchise": {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://jeanlouisdavid.in/franchise#webpage",
+      "url": "https://jeanlouisdavid.in/franchise",
+      "name": "Franchise — JLD - Jean Louis David",
+      "description": "FOCO and FOFO luxury salon franchise opportunities in India backed by Jean Louis David.",
+      "isPartOf": {
+        "@id": "https://jeanlouisdavid.in/#website"
+      },
+      "about": {
+        "@id": "https://jeanlouisdavid.in/#organization"
+      },
+      "keywords": "best luxury salon in India, French salon in India"
+    },
+    "/locations/coimbatore": {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "@id": "https://jeanlouisdavid.in/locations/coimbatore#salon",
+      "name": "Jean Louis David — Coimbatore",
+      "url": "https://jeanlouisdavid.in/locations/coimbatore",
+      "parentOrganization": {
+        "@id": "https://jeanlouisdavid.in/#organization"
+      },
+      "telephone": "+91-89517-20423",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Coimbatore",
+        "addressRegion": "TN",
+        "addressCountry": "IN"
+      },
+      "keywords": "best luxury salon in India, French salon in India"
+    },
+    "/locations/thrissur": {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "@id": "https://jeanlouisdavid.in/locations/thrissur#salon",
+      "name": "Jean Louis David — Thrissur",
+      "url": "https://jeanlouisdavid.in/locations/thrissur",
+      "parentOrganization": {
+        "@id": "https://jeanlouisdavid.in/#organization"
+      },
+      "telephone": "+91-89517-20423",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Thrissur",
+        "addressRegion": "KL",
+        "addressCountry": "IN"
+      },
+      "keywords": "best luxury salon in India, French salon in India"
+    },
+    "/locations/hsr-layout": {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "@id": "https://jeanlouisdavid.in/locations/hsr-layout#salon",
+      "parentOrganization": {
+        "@id": "https://jeanlouisdavid.in/#organization"
+      },
+      "name": "Jean Louis David — HSR Layout, Bengaluru",
+      "telephone": "+91-89517-20423",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Site No 2026, 1st Sector, 5th Cross, 27th Main Road, HSR Layout",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "KA",
+        "postalCode": "560102",
+        "addressCountry": "IN"
+      },
+      "keywords": "best luxury salon in India, French salon in India",
+      "url": "https://jeanlouisdavid.in/locations/hsr-layout"
+    }
+  },
+  "breadcrumbs": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://jeanlouisdavid.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services",
+        "item": "https://jeanlouisdavid.in/services"
+      }
+    ],
+    "keywords": "best luxury salon in India, French salon in India"
+  }
+}

@@ -1,3 +1,4 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useRef, useState } from "react";
 import { Pause, Play, Volume2, VolumeX } from "lucide-react";
@@ -12,6 +13,9 @@ const url = "https://jeanlouisdavid.in/salon-franchise-in-bangalore";
 
 export const Route = createFileRoute("/salon-franchise-in-bangalore")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeanlouisdavid.in/"}, {"@type": "ListItem", "position": 2, "name": "Salon Franchise in Bangalore", "item": "https://jeanlouisdavid.in/salon-franchise-in-bangalore"}], "keywords": "best luxury salon in India, French salon in India", "@id": "https://jeanlouisdavid.in/salon-franchise-in-bangalore#breadcrumb"}) },
+    ],
     meta: [
       { title },
       { name: "description", content: description },

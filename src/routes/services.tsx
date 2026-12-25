@@ -1,8 +1,13 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
 export const Route = createFileRoute("/services")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(schemaMatrix.pages["/services"]) },
+      { type: "application/ld+json", children: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeanlouisdavid.in/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://jeanlouisdavid.in/services"}], "keywords": "best luxury salon in India, French salon in India", "@id": "https://jeanlouisdavid.in/services#breadcrumb"}) },
+    ],
     meta: [
       { title: "Hair Salon Services & Treatments | Jean Louis David India" },
       { name: "description", content: "Explore premium salon services at Jean Louis David, including haircuts, hair colour, balayage, styling, Kerastase rituals, hair spa and professional hair repair treatments." },

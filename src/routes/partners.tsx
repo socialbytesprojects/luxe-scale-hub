@@ -1,7 +1,11 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/partners")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeanlouisdavid.in/"}, {"@type": "ListItem", "position": 2, "name": "Partners", "item": "https://jeanlouisdavid.in/partners"}], "keywords": "best luxury salon in India, French salon in India", "@id": "https://jeanlouisdavid.in/partners#breadcrumb"}) },
+    ],
     meta: [
       { title: "Our Professional Haircare Partners | Jean Louis David" },
       { name: "description", content: "Discover the professional haircare brands and industry partners associated with Jean Louis David. Learn about the products and expertise behind our premium salon experience." },

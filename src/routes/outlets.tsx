@@ -1,8 +1,12 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SALONS } from "@/lib/salons";
 
 export const Route = createFileRoute("/outlets")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeanlouisdavid.in/"}, {"@type": "ListItem", "position": 2, "name": "Outlets", "item": "https://jeanlouisdavid.in/outlets"}], "keywords": "best luxury salon in India, French salon in India", "@id": "https://jeanlouisdavid.in/outlets#breadcrumb"}) },
+    ],
     meta: [
       { title: "Salon Locations in India | Jean Louis David" },
       { name: "description", content: "Find Jean Louis David luxury salon locations in India. Explore our salons in Bengaluru, Thrissur and Coimbatore and book your next salon appointment." },

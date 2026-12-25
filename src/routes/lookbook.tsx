@@ -1,8 +1,13 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 
 export const Route = createFileRoute("/lookbook")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(schemaMatrix.pages["/lookbook"]) },
+      { type: "application/ld+json", children: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeanlouisdavid.in/"}, {"@type": "ListItem", "position": 2, "name": "Lookbook", "item": "https://jeanlouisdavid.in/lookbook"}], "keywords": "best luxury salon in India, French salon in India", "@id": "https://jeanlouisdavid.in/lookbook#breadcrumb"}) },
+    ],
     meta: [
       { title: "Haircut & Hairstyle Lookbook | Jean Louis David India" },
       { name: "description", content: "Explore the Jean Louis David hairstyle lookbook featuring women's haircuts, men's grooming, hair colour, balayage and contemporary styles. Find inspiration for your next salon visit." },

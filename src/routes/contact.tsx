@@ -1,8 +1,12 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute } from "@tanstack/react-router";
 import interiorCafe from "@/assets/interior-cafe.jpg";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeanlouisdavid.in/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://jeanlouisdavid.in/contact"}], "keywords": "best luxury salon in India, French salon in India", "@id": "https://jeanlouisdavid.in/contact#breadcrumb"}) },
+    ],
     meta: [
       { title: "Book a Salon Appointment | Jean Louis David India" },
       { name: "description", content: "Book your salon appointment with Jean Louis David India. Contact our team to experience premium haircuts, styling, hair colour and professional salon treatments." },

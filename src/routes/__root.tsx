@@ -1,3 +1,4 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import type { ErrorComponentProps } from "@tanstack/react-router";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
@@ -79,14 +80,17 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   loader: () => getAnalyticsId(),
   head: ({ loaderData }) => ({
-    scripts: loaderData?.id
-      ? [
-          { src: `https://www.googletagmanager.com/gtag/js?id=${loaderData.id}`, async: true },
-          {
-            children: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('set','developer_id.dZjgwMW',true);gtag('js',new Date());gtag('config','${loaderData.id}');`,
-          },
-        ]
-      : [],
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(schemaMatrix.siteWide) },
+      ...(loaderData?.id
+        ? [
+            { src: `https://www.googletagmanager.com/gtag/js?id=${loaderData.id}`, async: true },
+            {
+              children: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('set','developer_id.dZjgwMW',true);gtag('js',new Date());gtag('config','${loaderData.id}');`,
+            },
+          ]
+        : []),
+    ],
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },

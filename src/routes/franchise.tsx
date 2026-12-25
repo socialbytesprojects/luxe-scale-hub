@@ -1,3 +1,4 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { toast } from "sonner";
@@ -7,6 +8,10 @@ const brandSlide = (n: number) => `/brand-slides/slide-${String(n).padStart(2, "
 
 export const Route = createFileRoute("/franchise")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(schemaMatrix.pages["/franchise"]) },
+      { type: "application/ld+json", children: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jeanlouisdavid.in/"}, {"@type": "ListItem", "position": 2, "name": "Franchise", "item": "https://jeanlouisdavid.in/franchise"}], "keywords": "best luxury salon in India, French salon in India", "@id": "https://jeanlouisdavid.in/franchise#breadcrumb"}) },
+    ],
     meta: [
       { title: "Salon Franchise Opportunities in India | Jean Louis David" },
       { name: "description", content: "Explore Jean Louis David salon franchise opportunities in India. Partner with an established French luxury salon brand and benefit from operational, marketing and training support." },

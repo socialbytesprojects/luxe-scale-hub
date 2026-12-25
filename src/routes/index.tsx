@@ -1,33 +1,15 @@
+import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import partnershipVideo from "@/assets/partnership.mp4.asset.json";
 import heroVideo from "@/assets/jld-hero.mp4.asset.json";
 import { SALONS } from "@/lib/salons";
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "HairSalon",
-  name: "JLD — Jean Louis David India",
-  description: "A house of beauty rooted in 65 years of French heritage. Luxury hair, colour and styling across India.",
-  url: "https://jeanlouisdavid.in",
-  telephone: "+91-95095-02222",
-  email: "info@jeanlouisdavid.in",
-  sameAs: [
-    "https://www.instagram.com/jeanlouisdavid.in",
-  ],
-  priceRange: "$$$",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Site No 2026, 1st Sector, 5th Cross, 27th Main Road, HSR Layout",
-    addressLocality: "Bengaluru",
-    addressRegion: "Karnataka",
-    addressCountry: "IN",
-    postalCode: "560102",
-  },
-};
-
 export const Route = createFileRoute("/")({
   head: () => ({
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(schemaMatrix.pages["/"]) },
+    ],
     meta: [
       { title: "Luxury Hair Salon in India | Jean Louis David" },
       { name: "description", content: "Discover Jean Louis David, a French luxury salon brand in India. Experience premium haircuts, styling, hair colour and professional hair treatments." },
@@ -40,7 +22,6 @@ export const Route = createFileRoute("/")({
       { name: "twitter:description", content: "Discover Jean Louis David, a French luxury salon brand in India. Experience premium haircuts, styling, hair colour and professional hair treatments." },
     ],
     links: [{ rel: "canonical", href: "https://jeanlouisdavid.in/" }],
-    scripts: [{ type: "application/ld+json", children: JSON.stringify(localBusinessSchema) }],
   }),
   component: Index,
 });

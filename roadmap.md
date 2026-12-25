@@ -10,3 +10,6 @@
 - [x] Add a separate Bangalore landing page with all supplied content and the homepage’s visual style.
 - [x] Verify the Bangalore page, booking links, FAQs, and mobile layout.
 - [x] Redesign Bangalore Sections 3 onward with cards and grids; verify desktop and mobile.
+
+- [x] Apply the new schema matrix, matching the existing HSR URL and preserving page layouts.
+- [x] Verify page schema, breadcrumbs, shared organization details, and existing search tags.
