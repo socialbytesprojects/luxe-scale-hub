@@ -26,30 +26,6 @@ const localBusinessSchema = {
   },
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "url": "https://jeanlouisdavid.in/",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is Jean Louis David (JLD)?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Founded in Paris in 1961, Jean Louis David is an international luxury hair salon brand with over 750 salons across more than 20 countries, expanding in India through master franchise agreements."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can entrepreneurs partner with Jean Louis David in India?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Prospective partners can review the FOCO and FOFO models and submit an enquiry on the franchise page at https://jeanlouisdavid.in/franchise."
-      }
-    }
-  ]
-};
-
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -64,10 +40,7 @@ export const Route = createFileRoute("/")({
       { name: "twitter:description", content: "Discover Jean Louis David, a French luxury salon brand in India. Experience premium haircuts, styling, hair colour and professional hair treatments." },
     ],
     links: [{ rel: "canonical", href: "https://jeanlouisdavid.in/" }],
-    scripts: [
-      { type: "application/ld+json", children: JSON.stringify(localBusinessSchema) },
-      { type: "application/ld+json", children: JSON.stringify(faqSchema) },
-    ],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(localBusinessSchema) }],
   }),
   component: Index,
 });
