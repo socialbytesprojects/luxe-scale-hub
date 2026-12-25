@@ -207,7 +207,7 @@
       "@context": "https://schema.org",
       "@type": "BeautySalon",
       "@id": "https://jeanlouisdavid.in/locations/coimbatore#salon",
-      "name": "Jean Louis David — Coimbatore",
+      "name": "Coimbatore Salon — JLD",
       "url": "https://jeanlouisdavid.in/locations/coimbatore",
       "parentOrganization": {
         "@id": "https://jeanlouisdavid.in/#organization"
@@ -219,7 +219,8 @@
         "addressRegion": "TN",
         "addressCountry": "IN"
       },
-      "keywords": "best luxury salon in India, French salon in India"
+      "email": "info@jeanlouisdavid.in",
+      "keywords": "best luxury salon in India, French salon in India, luxury salon Coimbatore"
     },
     "/locations/thrissur": {
       "@context": "https://schema.org",
