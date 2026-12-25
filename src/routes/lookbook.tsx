@@ -1,8 +1,25 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://jeanlouisdavid.in/lookbook",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What styles are featured in the JLD Lookbook?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The lookbook showcases women's cuts (including Coupes Femme), men's grooming, colour and gloss, contrast and sunlight, curly and coils, and two-in-one low and sculpted styles."
+      }
+    }
+  ]
+};
+
 export const Route = createFileRoute("/lookbook")({
   head: () => ({
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(faqSchema) }],
     meta: [
       { title: "Haircut & Hairstyle Lookbook | Jean Louis David India" },
       { name: "description", content: "Explore the Jean Louis David hairstyle lookbook featuring women's haircuts, men's grooming, hair colour, balayage and contemporary styles. Find inspiration for your next salon visit." },

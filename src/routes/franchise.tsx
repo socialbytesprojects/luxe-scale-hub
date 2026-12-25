@@ -5,8 +5,41 @@ import { submitFranchiseEnquiry } from "@/lib/submissions.functions";
 
 const brandSlide = (n: number) => `/brand-slides/slide-${String(n).padStart(2, "0")}.jpg`;
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://jeanlouisdavid.in/franchise",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What franchise models does Jean Louis David India offer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jean Louis David (JLD) India offers FOCO (Franchise Owned, Company Operated), where JLD's operations team handles day-to-day salon operations for investor-partners, and FOFO (Franchise Owned, Franchise Operated), designed for hands-on owner-operators backed by JLD systems and support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What support is included in a Jean Louis David franchise setup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Partnerships include turnkey salon setup (site selection, lease negotiation, interiors, and launch), stylist recruitment and training, end-to-end marketing support, central accounting and GST/statutory compliance support, and access to L'Oréal Professionnel and Kérastase products with integrated booking and POS technology."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the stages of the JLD partnership journey?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The partnership journey follows five stages: Enquiry & Alignment, Site & Design, Build & Recruit, Launch, and Ongoing Growth."
+      }
+    }
+  ]
+};
+
 export const Route = createFileRoute("/franchise")({
   head: () => ({
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(faqSchema) }],
     meta: [
       { title: "Salon Franchise Opportunities in India | Jean Louis David" },
       { name: "description", content: "Explore Jean Louis David salon franchise opportunities in India. Partner with an established French luxury salon brand and benefit from operational, marketing and training support." },

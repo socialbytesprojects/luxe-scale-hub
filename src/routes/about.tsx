@@ -2,8 +2,33 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import sonniyaImg from "@/assets/sonniya.png.asset.json";
 import nitinImg from "@/assets/nitin.png.asset.json";
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://jeanlouisdavid.in/about",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who leads the Jean Louis David chapter in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The India chapter is led by Sonniya and Nitin Sharma, bringing two decades of experience in service-led businesses and over a decade focused on the premium salon industry."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What product lines are used in Jean Louis David salons?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "JLD salons use global professional lines including L'Oréal Professionnel and Kérastase alongside house consultation and cutting standards."
+      }
+    }
+  ]
+};
+
 export const Route = createFileRoute("/about")({
   head: () => ({
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(faqSchema) }],
     meta: [
       { title: "About Jean Louis David | French Luxury Salon Heritage" },
       { name: "description", content: "Discover the story of Jean Louis David, a French salon brand established in Paris in 1961. Explore its heritage, expertise and vision for luxury haircare in India." },

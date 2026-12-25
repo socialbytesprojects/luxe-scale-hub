@@ -1,8 +1,33 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://jeanlouisdavid.in/services",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where is Jean Louis David India's listed contact address?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The listed contact address is Site No 2026, 1st Sector, 5th Cross, 27th Main Road, HSR Layout, Bengaluru, Karnataka, reachable at +91 89517 20423 or info@jeanlouisdavid.in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I enquire about franchise opportunities from the services page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Navigation links connect directly to the Franchise and Contact sections, or you can visit https://jeanlouisdavid.in/franchise."
+      }
+    }
+  ]
+};
+
 export const Route = createFileRoute("/services")({
   head: () => ({
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(faqSchema) }],
     meta: [
       { title: "Hair Salon Services & Treatments | Jean Louis David India" },
       { name: "description", content: "Explore premium salon services at Jean Louis David, including haircuts, hair colour, balayage, styling, Kerastase rituals, hair spa and professional hair repair treatments." },
