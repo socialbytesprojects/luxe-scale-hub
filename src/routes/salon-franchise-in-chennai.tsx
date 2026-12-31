@@ -69,21 +69,22 @@ function SectionBody({ id, blocks }: { id: number; blocks: string[] }) {
 
 function ChennaiFranchisePage() {
   const hero = content[0]!;
-  return <>
-    <section className="bg-noir text-ivory pt-36 md:pt-48 pb-16 md:pb-24">
+  return <div className="chennai-editorial">
+    <section className="chennai-editorial-hero bg-noir text-ivory pt-36 md:pt-48 pb-16 md:pb-24">
       <div className="max-w-[1400px] mx-auto px-6 md:px-10">
         <nav aria-label="Breadcrumb" className="flex flex-wrap gap-3 text-sm text-ivory/75 mb-10"><Link to="/" className="underline underline-offset-4">Home</Link><span aria-hidden="true">/</span><span>Salon Franchise in Chennai</span></nav>
         <p className="eyebrow !text-champagne mb-6">— French heritage. Chennai opportunity.</p>
-        <h1 className="font-display text-4xl md:text-6xl leading-[1.06] max-w-5xl">{hero.heading}</h1>
-        <div className="grid lg:grid-cols-[minmax(0,1fr)_260px] gap-12 lg:gap-20 mt-8">
-          <Paragraphs blocks={hero.blocks} />
-          <dl className="border-t lg:border-t-0 lg:border-l border-champagne/40 pt-8 lg:pt-0 lg:pl-10 flex lg:flex-col flex-wrap gap-8">{[["1961", "Founded in Paris"], ["750+", "Salons worldwide"], ["20+", "Countries"]].map(([value, label]) => <div key={label}><dt className="font-display text-4xl text-champagne">{value}</dt><dd className="font-editorial text-xl mt-2 text-ivory/80">{label}</dd></div>)}</dl>
+        <div className="chennai-visual-hero">
+          <div><h1 className="font-display text-4xl md:text-6xl leading-[1.06] max-w-5xl">{hero.heading}</h1><Paragraphs blocks={hero.blocks.slice(0, 1)} /><Actions text={hero.blocks[4]!} /></div>
+          <figure className="chennai-cover"><img src="/lookbook/coupes-femme/coupes-femme-001.jpg" alt="Jean Louis David hair collection and brand campaign" width={769} height={1027} fetchPriority="high" /><figcaption>Jean Louis David · French hairdressing heritage</figcaption></figure>
         </div>
+        <dl className="chennai-statistics">{[["1961", "Founded in Paris"], ["750+", "Salons worldwide"], ["20+", "Countries"]].map(([value, label]) => <div key={label}><dt>{value}</dt><dd>{label}</dd></div>)}</dl>
+        <div className="chennai-hero-introduction"><Paragraphs blocks={hero.blocks.slice(1, 4)} /></div>
       </div>
     </section>
     <nav aria-label="On this page" className="bg-beige border-b border-champagne/30"><div className="max-w-[1400px] mx-auto px-6 md:px-10 py-6 flex flex-wrap gap-x-8 gap-y-4 text-sm">{[[4, "Chennai locations"], [5, "Partner support"], [6, "FOCO & FOFO"], [7, "Opening journey"], [9, "Investment"], [10, "FAQs"]].map(([id, label]) => <a key={id} href={`#section-${id}`} className="underline underline-offset-4">{label}</a>)}</div></nav>
-    {content.slice(1).map((section) => <section key={section.id} id={`section-${section.id}`} className={`${section.id === 11 ? "bg-noir text-ivory" : section.id % 2 === 0 ? "bg-beige text-noir" : "bg-ivory text-noir"} py-16 md:py-24 scroll-mt-28`}>
-      <div className="max-w-[1400px] mx-auto px-6 md:px-10"><p className={`eyebrow mb-5 ${section.id === 11 ? "!text-champagne" : ""}`}>— {String(section.id).padStart(2, "0")} / {section.label}</p><h2 className="font-display text-3xl md:text-5xl leading-[1.1] max-w-5xl mb-10">{section.heading}</h2><SectionBody id={section.id} blocks={section.blocks} /></div>
+    {content.slice(1).map((section) => <section key={section.id} id={`section-${section.id}`} className={`chennai-editorial-section ${section.id % 2 === 0 ? "bg-ivory text-noir" : "chennai-editorial-dark bg-noir text-ivory"} py-16 md:py-24 scroll-mt-28`}>
+      <div className="max-w-[1400px] mx-auto px-6 md:px-10"><header className="chennai-editorial-heading"><span aria-hidden="true" className="chennai-editorial-number">{String(section.id).padStart(2, "0")}</span><div><p className="eyebrow mb-5">{section.label}</p><h2 className="font-display text-3xl md:text-5xl leading-[1.1] max-w-5xl mb-10">{section.heading}</h2></div></header>{section.id === 2 ? <div className="chennai-story-layout"><figure><img src="/lookbook/contrast-sunlight/contrast-sunlight-001.jpg" alt="Jean Louis David premium hair colour campaign" width={768} height={954} loading="lazy" /><figcaption>Jean Louis David · International collections</figcaption></figure><SectionBody id={section.id} blocks={section.blocks} /></div> : <SectionBody id={section.id} blocks={section.blocks} />}</div>
     </section>)}
-  </>;
+  </div>;
 }

@@ -29,3 +29,4 @@
 
 - [x] Create the separate Chennai franchise page with all supplied content and search details.
 - [x] Verify Chennai content, FAQs, enquiry links, sitemap and desktop/mobile layout.
+- [x] Revise the rejected text-heavy Chennai design with brand photography, distinctive cards, and visual franchise comparisons; verify desktop and phone layouts.

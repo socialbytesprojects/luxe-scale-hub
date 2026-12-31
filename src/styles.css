@@ -260,6 +260,238 @@
   }
 }
 
+/* Chennai franchise: typography-led luxury, scoped to this page. */
+.chennai-editorial {
+  --editorial-rule: color-mix(in oklab, var(--noir) 25%, transparent);
+}
+.chennai-editorial-hero,
+.chennai-editorial-dark {
+  --editorial-rule: color-mix(in oklab, var(--ivory) 30%, transparent);
+}
+.chennai-editorial-hero {
+  padding-bottom: clamp(4rem, 9vw, 8rem);
+}
+.chennai-editorial h1 {
+  font-size: clamp(2.6rem, 6.2vw, 5.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  max-width: 19ch;
+  margin-block: 2rem 3rem;
+}
+.chennai-editorial-section {
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+}
+.chennai-editorial-heading {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  gap: 2rem;
+  border-top: 1px solid var(--editorial-rule);
+  padding-top: 2rem;
+  margin-bottom: 2rem;
+}
+.chennai-editorial-number {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 1;
+  color: var(--champagne);
+}
+.chennai-editorial h2 {
+  font-size: clamp(2.2rem, 4.6vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  max-width: 24ch;
+  margin-bottom: 1rem;
+}
+.chennai-editorial p {
+  text-wrap: pretty;
+}
+.chennai-editorial-section article,
+.chennai-editorial-section li {
+  background: transparent;
+  border-color: var(--editorial-rule);
+}
+.chennai-editorial-section article {
+  padding-block: 2rem;
+  border-width: 1px 0 0;
+}
+.chennai-editorial-section article h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: 1.15;
+}
+.chennai-editorial-dark .eyebrow,
+.chennai-editorial-dark li > span:first-child {
+  color: var(--champagne);
+}
+.chennai-editorial details {
+  border-color: var(--editorial-rule);
+  padding-block: 1.8rem;
+}
+.chennai-editorial details summary {
+  padding-right: 1rem;
+}
+.chennai-editorial details[open] summary {
+  color: var(--brown);
+}
+.chennai-editorial .btn-gold {
+  background: var(--ivory);
+  color: var(--noir);
+  border-color: var(--ivory);
+  letter-spacing: 0.12em;
+  max-width: 100%;
+  text-align: center;
+}
+.chennai-editorial-section:not(.chennai-editorial-dark) .btn-gold {
+  background: var(--noir);
+  color: var(--ivory);
+  border-color: var(--noir);
+}
+.chennai-editorial .btn-gold:hover {
+  background: var(--beige);
+  color: var(--noir);
+  border-color: var(--beige);
+}
+.chennai-editorial a:focus-visible,
+.chennai-editorial summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+@media (max-width: 640px) {
+  .chennai-editorial-heading {
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+  .chennai-editorial-number {
+    font-size: 2rem;
+  }
+  .chennai-editorial .eyebrow {
+    letter-spacing: 0.15em;
+    line-height: 1.8;
+  }
+  .chennai-editorial-section article {
+    padding-inline: 0;
+  }
+}
+
+.chennai-visual-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.8fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+.chennai-visual-hero h1 {
+  font-size: clamp(2.5rem, 4.6vw, 4.2rem);
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+.chennai-cover {
+  position: relative;
+  padding: 0.7rem;
+  border: 1px solid var(--editorial-rule);
+  transform: rotate(2deg);
+}
+.chennai-cover img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.chennai-editorial figcaption {
+  font-size: 0.55rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 0.8rem;
+  line-height: 1.8;
+}
+.chennai-statistics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 4rem;
+  padding-block: 2rem;
+  border-block: 1px solid var(--editorial-rule);
+  text-align: center;
+}
+.chennai-statistics > div + div {
+  border-left: 1px solid var(--editorial-rule);
+}
+.chennai-statistics dt {
+  font-family: var(--font-display);
+  color: var(--champagne);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+.chennai-statistics dd {
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.chennai-hero-introduction {
+  margin-top: 3rem;
+}
+.chennai-hero-introduction > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  font-size: 1.15rem;
+}
+.chennai-hero-introduction p {
+  margin: 0;
+}
+.chennai-story-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: 3rem;
+  align-items: start;
+}
+.chennai-story-layout img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.chennai-editorial-section article {
+  padding: 1.8rem;
+  border: 1px solid var(--editorial-rule);
+  background: color-mix(in oklab, var(--ivory) 5%, transparent);
+}
+.chennai-editorial-section:not(.chennai-editorial-dark) article {
+  background: var(--beige);
+}
+.chennai-editorial-section article .eyebrow {
+  display: inline-flex;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--editorial-rule);
+  border-radius: 50%;
+  letter-spacing: 0;
+}
+.chennai-editorial #section-6 article:first-child {
+  background: var(--noir);
+  color: var(--ivory);
+}
+.chennai-editorial #section-6 article:last-child {
+  background: var(--beige);
+  color: var(--noir);
+}
+.chennai-editorial #section-4 li,
+.chennai-editorial #section-8 li,
+.chennai-editorial #section-9 li {
+  border-left: 3px solid var(--champagne);
+}
+@media (max-width: 767px) {
+  .chennai-visual-hero,
+  .chennai-story-layout,
+  .chennai-hero-introduction > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chennai-cover {
+    transform: none;
+    max-width: 25rem;
+  }
+  .chennai-statistics dd {
+    letter-spacing: 0;
+    padding-inline: 0.3rem;
+  }
+}
+
 /* Coimbatore: editorial rhythm, scoped so other location pages stay unchanged. */
 .coimbatore-page {
   color: var(--noir);
