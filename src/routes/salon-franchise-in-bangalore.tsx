@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
+import faqSchema from "@/components/bangalore-franchise-faq-schema.json";
 
 const title = "Salon Franchise in Bangalore | Jean Louis David (JLD)";
 const description = "Own a French salon franchise in Bangalore with Jean Louis David. Founded in Paris in 1961. FOCO and FOFO models. Request the franchise deck.";
@@ -62,7 +63,7 @@ export const Route = createFileRoute("/salon-franchise-in-bangalore")({
           { "@type": "ListItem", position: 2, name: "Salon Franchise in Bangalore", item: url },
         ] },
       ],
-    }) }],
+    }) }, { type: "application/ld+json", children: JSON.stringify(faqSchema) }],
   }),
   component: BangaloreFranchisePage,
 });

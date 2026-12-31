@@ -1,0 +1,47 @@
+
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does a Jean Louis David franchise cost in Bangalore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The investment required for a Jean Louis David franchise in Bangalore depends on the location, salon size and business model. Interested investors can request the franchise deck for current investment figures, including franchise fees and royalty details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I own a Jean Louis David salon without running it every day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Under the FOCO (Franchise Owned, Company Operated) model, the investor owns the franchise while Jean Louis David's operations team manages the salon's day-to-day operations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need salon experience to own a Jean Louis David franchise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No prior salon experience is required to enquire about a Jean Louis David franchise. The brand provides training and operational support, while the FOCO model is designed for investor-partners interested in owning a salon business."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Jean Louis David help find a salon franchise location in Bangalore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Jean Louis David provides franchise location support, including site selection, lease negotiation, salon design and setup assistance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How soon will I hear back after submitting a Jean Louis David franchise enquiry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jean Louis David's partnerships team aims to respond to franchise enquiries within 48 hours."
+      }
+    }
+  ]
+}
