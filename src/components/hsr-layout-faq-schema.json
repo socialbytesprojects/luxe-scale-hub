@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Jean Louis David a French salon in Bangalore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Jean Louis David brings French hairdressing heritage to Bengaluru with a dedicated salon location in HSR Layout offering haircuts, hair coloring, treatments, and grooming services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the benefits of choosing a French salon in Bangalore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A French salon in Bangalore prioritizes low-maintenance hair grow-out, dimensional color, and climate-adapted consultations. This delivers a luxury salon Bangalore experience with wearable results that last beyond the salon visit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes Jean Louis David one of the best luxury salons in Bangalore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jean Louis David HSR Layout combines French hairdressing techniques, consultation-led color planning, and layered restorative hair treatments. Its service pricing is based on hair length, service requirements, and stylist level."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Jean Louis David the most expensive salon in Bangalore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No single salon holds a verified permanent title as the most expensive salon in Bangalore, as final costs depend on hair length, lightening sessions, color requirements, and imported treatments. Jean Louis David HSR Layout is positioned in the luxury salon Bangalore segment rather than the discount salon category."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should I prepare for a balayage or color-correction visit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Arrive with clean hair and minimal styling products if possible. Bring reference photos showing your desired hair color and maintenance preferences. Inform your stylist about previous box-dye, keratin treatments, or other chemical hair services."
+      }
+    }
+  ]
+}
