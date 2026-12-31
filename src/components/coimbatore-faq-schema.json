@@ -1,14 +1,13 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://jeanlouisdavid.in/locations/coimbatore#faq",
   "mainEntity": [
     {
       "@type": "Question",
       "name": "Is Jean Louis David a French salon in Coimbatore?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Jean Louis David brings French hairdressing heritage to Coimbatore with a salon offering precision cuts, coloring, treatments, skin, and nail care."
+        "text": "Yes. Jean Louis David brings French hairdressing heritage to Tamil Nadu with a dedicated location in Coimbatore offering haircuts, hair coloring, skincare, nail care, and grooming services."
       }
     },
     {
@@ -16,7 +15,15 @@
       "name": "What are the benefits of choosing a French salon in Coimbatore?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A French salon in Coimbatore prioritizes low-maintenance grow-out, dimensional color, and climate-adapted consultations within the luxury salon tier."
+        "text": "A French salon in Coimbatore prioritizes low-maintenance hair growth, dimensional color, and climate-adapted consultations. This delivers a luxury salon experience with wearable results that last beyond the salon visit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes Jean Louis David one of the best luxury salons in Coimbatore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jean Louis David Coimbatore combines French hairdressing techniques, consultation-led color planning, and restorative hair treatments. Its service pricing is based on hair length, service requirements, and stylist level."
       }
     },
     {
@@ -24,7 +31,15 @@
       "name": "Is Jean Louis David the most expensive salon in Coimbatore?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No single venue has a verified permanent ranking as the most expensive salon in Coimbatore. Final pricing varies by hair length, color complexity, and selected rituals within the luxury salon tier."
+        "text": "No single salon holds a verified permanent title as the most expensive salon in Coimbatore. Final costs depend on hair length, lightening sessions, color requirements, and treatments. Jean Louis David Coimbatore is positioned in the luxury salon segment rather than the discount salon category."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should I prepare for a balayage or color-correction visit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Arrive with clean hair and minimal styling products if possible. Bring reference photos showing your desired hair color and maintenance preferences. Inform your stylist about previous box dye, keratin treatments, or other chemical hair services."
       }
     }
   ]
