@@ -2,6 +2,7 @@ import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SalonLocationPage } from "@/components/SalonLocationPage";
 import content from "@/components/coimbatore-page-content.json";
+import faqSchema from "@/components/coimbatore-faq-schema.json";
 import { SALONS } from "@/lib/salons";
 import {
   Accordion,
@@ -12,16 +13,6 @@ import {
 import { ArrowUpRight, Scissors, Sparkles, MapPin, Layers } from "lucide-react";
 
 const salon = SALONS.find((entry) => entry.to === "/locations/coimbatore")!;
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://jeanlouisdavid.in/locations/coimbatore#faq",
-  mainEntity: content.faqs.map(({ question, answer }) => ({
-    "@type": "Question",
-    name: question,
-    acceptedAnswer: { "@type": "Answer", text: answer },
-  })),
-};
 const photos = [
   "/lookbook/coupes-femme/coupes-femme-001.jpg",
   "/lookbook/contrast-sunlight/contrast-sunlight-001.jpg",

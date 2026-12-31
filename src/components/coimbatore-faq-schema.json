@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://jeanlouisdavid.in/locations/coimbatore#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Jean Louis David a French salon in Coimbatore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Jean Louis David brings French hairdressing heritage to Coimbatore with a salon offering precision cuts, coloring, treatments, skin, and nail care."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the benefits of choosing a French salon in Coimbatore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A French salon in Coimbatore prioritizes low-maintenance grow-out, dimensional color, and climate-adapted consultations within the luxury salon tier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Jean Louis David the most expensive salon in Coimbatore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No single venue has a verified permanent ranking as the most expensive salon in Coimbatore. Final pricing varies by hair length, color complexity, and selected rituals within the luxury salon tier."
+      }
+    }
+  ]
+}
