@@ -35,6 +35,7 @@ function Index() {
       <MeetFounders />
       <SummerCollection />
       <SalonGallery />
+      <BrandIntroduction />
       <InvestorCTA />
     </>
   );
@@ -331,6 +332,69 @@ function SalonGallery() {
               </div>
             </article>
           ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─────────────────────  BRAND INTRODUCTION  ───────────────────── */
+function BrandIntroduction() {
+  return (
+    <section
+      aria-labelledby="brand-introduction-title"
+      className="relative overflow-hidden bg-noir py-20 text-ivory md:py-28"
+    >
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-6 top-1/2 hidden -translate-y-1/2 font-display text-[16rem] leading-none text-ivory/5 lg:block xl:text-[22rem]"
+      >
+        1961
+      </span>
+      <div className="relative mx-auto max-w-[1400px] px-6 md:px-10">
+        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <p className="eyebrow mb-5 !text-champagne">— The Jean Louis David Story</p>
+            <h2
+              id="brand-introduction-title"
+              className="font-display text-4xl leading-[1.08] md:text-5xl lg:text-6xl"
+            >
+              Who Is <em className="font-editorial italic text-champagne">Jean Louis David</em>?
+            </h2>
+            <Link to="/about" className="btn-gold mt-8 inline-flex">
+              Discover Our Story
+            </Link>
+          </div>
+
+          <div className="border-t border-champagne/40 pt-8 lg:col-span-7 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
+            <div className="max-w-2xl space-y-5">
+              <p className="font-editorial text-xl leading-relaxed text-ivory/90 md:text-2xl">
+                Jean Louis David is a renowned French luxury hair salon brand founded in Paris in
+                1961. Built on a passion for creativity, innovation and professional hairdressing,
+                the brand has transformed the salon experience through its distinctive French
+                approach to haircuts, styling and haircare.
+              </p>
+              <p className="font-editorial text-xl leading-relaxed text-ivory/90 md:text-2xl">
+                With more than six decades of international experience, 750+ salons and a presence
+                in over 20 countries, Jean Louis David brings its celebrated salon heritage to
+                India.
+              </p>
+            </div>
+            <div className="mt-10 grid grid-cols-1 gap-5 border-t border-ivory/15 pt-8 sm:grid-cols-3">
+              <div>
+                <p className="font-display text-4xl text-champagne md:text-5xl">1961</p>
+                <p className="eyebrow mt-2 !text-ivory/70">Founded in Paris</p>
+              </div>
+              <div>
+                <p className="font-display text-4xl text-champagne md:text-5xl">750+</p>
+                <p className="eyebrow mt-2 !text-ivory/70">Salons Worldwide</p>
+              </div>
+              <div>
+                <p className="font-display text-4xl text-champagne md:text-5xl">20+</p>
+                <p className="eyebrow mt-2 !text-ivory/70">Countries</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
