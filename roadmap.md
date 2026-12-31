@@ -17,3 +17,6 @@
 - [x] Redesign Coimbatore with all ten supplied sections and existing photography.
 - [x] Verify content, FAQs, booking/lookbook links, search schema, and desktop/mobile layout.
 - [ ] Exact Coimbatore salon map pin awaits the owner’s Google Maps link; show only the Saibaba Colony area meanwhile.
+
+- [x] Update Thrissur with the shared ten-section editorial layout and all supplied content.
+- [x] Verify Thrissur and Coimbatore content, schema, FAQs, links and mobile layout.
