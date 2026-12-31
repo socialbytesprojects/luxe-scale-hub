@@ -20,3 +20,6 @@
 
 - [x] Update Thrissur with the shared ten-section editorial layout and all supplied content.
 - [x] Verify Thrissur and Coimbatore content, schema, FAQs, links and mobile layout.
+
+- [x] Update HSR Layout with the shared ten-section design and supplied content.
+- [x] Verify HSR content, FAQs, schema, links and desktop/mobile layout.

@@ -75,9 +75,9 @@ export function EditorialSalonPage({
               id="coimbatore-title"
               className="max-w-[900px] font-display text-4xl md:text-7xl leading-[1.04]"
             >
-              Jean Louis David {city}{" "}
+              {content.title.split(" — ")[0]}{" "}
               <span className="block mt-3 font-editorial italic text-3xl md:text-6xl">
-                — French Salon in {city}
+                — {content.title.split(" — ")[1]}
               </span>
             </h1>
             <p className="max-w-[670px] mt-8 text-base md:text-lg leading-relaxed text-ivory/95">
