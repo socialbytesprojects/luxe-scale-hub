@@ -36,6 +36,7 @@ function Index() {
       <SummerCollection />
       <SalonGallery />
       <BrandIntroduction />
+      <ServicesIntroduction />
       <InvestorCTA />
     </>
   );
@@ -395,6 +396,85 @@ function BrandIntroduction() {
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─────────────────────  SERVICES INTRODUCTION  ───────────────────── */
+const HOME_SERVICES = [
+  {
+    number: "1.",
+    title: "Professional Haircuts",
+    description:
+      "Discover precision haircuts designed around your face shape, hair texture, lifestyle and personal preferences. From contemporary women's haircuts to sophisticated men's hairstyles, every cut is approached with attention to detail.",
+  },
+  {
+    number: "2.",
+    title: "Hair Colour & Highlights",
+    description:
+      "Refresh your appearance with professional hair colour services. Explore global hair colour, highlights, babylights, balayage, ombré and personalised colour transformations.",
+  },
+  {
+    number: "3.",
+    title: "Hair Styling & Blowouts",
+    description:
+      "Get the perfect finish for every occasion with professional blow-drying, styling, ironing and special occasion hairstyling.",
+  },
+  {
+    number: "4.",
+    title: "Premium Hair Treatments",
+    description:
+      "Give your hair the care it deserves with professional treatments designed for hydration, nourishment, smoothness and repair.",
+  },
+  {
+    number: "5.",
+    title: "Kérastase Hair Rituals",
+    description:
+      "Experience premium in-salon haircare rituals powered by Kérastase, tailored to your hair's specific needs.",
+  },
+  {
+    number: "6.",
+    title: "Hair Texture & Bonding",
+    description:
+      "Explore professional smoothening, straightening, rebonding and bond-building services for your desired hair finish.",
+  },
+];
+
+function ServicesIntroduction() {
+  return (
+    <section aria-labelledby="home-services-title" className="bg-ivory py-20 md:py-28">
+      <div className="mx-auto max-w-[1400px] px-6 md:px-10">
+        <div className="grid gap-8 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-7">
+            <p className="eyebrow mb-5">— The Art of French Hairdressing</p>
+            <h2 id="home-services-title" className="font-display text-4xl leading-[1.08] text-noir md:text-5xl lg:text-6xl">
+              What Makes Jean Louis David a <em className="font-editorial italic text-champagne">Premium Hair Salon</em>?
+            </h2>
+          </div>
+          <div className="space-y-5 lg:col-span-5 lg:pt-12">
+            <p className="font-editorial text-xl leading-relaxed text-noir/80 md:text-2xl">
+              At Jean Louis David, hair is more than appearance. It is a form of personal expression.
+            </p>
+            <p className="font-editorial text-xl leading-relaxed text-noir/80 md:text-2xl">
+              We offer a comprehensive range of professional salon services designed to enhance your look while supporting your hair's individual needs.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-12 grid gap-5 md:grid-cols-2 md:gap-6 xl:grid-cols-3">
+          {HOME_SERVICES.map((service) => (
+            <article key={service.number} className="flex h-full flex-col border border-noir/10 bg-beige/40 p-7 transition-colors hover:border-champagne md:p-8">
+              <p className="font-display text-3xl text-champagne">{service.number}</p>
+              <h3 className="mt-6 font-display text-2xl leading-tight text-noir md:text-3xl">{service.title}</h3>
+              <p className="mt-4 font-editorial text-lg leading-relaxed text-noir/80 md:text-xl">{service.description}</p>
+            </article>
+          ))}
+        </div>
+
+        <div className="mt-12 text-center">
+          <Link to="/services" className="btn-noir inline-flex">Explore All Salon Services</Link>
         </div>
       </div>
     </section>
