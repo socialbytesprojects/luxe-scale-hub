@@ -23,3 +23,6 @@
 
 - [x] Update HSR Layout with the shared ten-section design and supplied content.
 - [x] Verify HSR content, FAQs, schema, links and desktop/mobile layout.
+
+- [x] Replace Bangalore landing content with the supplied franchise page and search metadata.
+- [x] Verify franchise comparison, FAQs, enquiry links and desktop/mobile presentation.
