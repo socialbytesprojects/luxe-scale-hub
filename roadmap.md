@@ -26,3 +26,6 @@
 
 - [x] Replace Bangalore landing content with the supplied franchise page and search metadata.
 - [x] Verify franchise comparison, FAQs, enquiry links and desktop/mobile presentation.
+
+- [x] Create the separate Chennai franchise page with all supplied content and search details.
+- [x] Verify Chennai content, FAQs, enquiry links, sitemap and desktop/mobile layout.

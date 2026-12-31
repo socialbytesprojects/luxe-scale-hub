@@ -20,6 +20,7 @@ import { Route as OutletsRouteImport } from './routes/outlets'
 import { Route as PartnersRouteImport } from './routes/partners'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as SalonFranchiseInBangaloreRouteImport } from './routes/salon-franchise-in-bangalore'
+import { Route as SalonFranchiseInChennaiRouteImport } from './routes/salon-franchise-in-chennai'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/admin'
@@ -82,6 +83,11 @@ const SalonFranchiseInBangaloreRoute =
     path: '/salon-franchise-in-bangalore',
     getParentRoute: () => rootRouteImport,
   } as any)
+const SalonFranchiseInChennaiRoute = SalonFranchiseInChennaiRouteImport.update({
+  id: '/salon-franchise-in-chennai',
+  path: '/salon-franchise-in-chennai',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesRoute = ServicesRouteImport.update({
   id: '/services',
   path: '/services',
@@ -124,6 +130,7 @@ export interface FileRoutesByFullPath {
   '/partners': typeof PartnersRoute
   '/reset-password': typeof ResetPasswordRoute
   '/salon-franchise-in-bangalore': typeof SalonFranchiseInBangaloreRoute
+  '/salon-franchise-in-chennai': typeof SalonFranchiseInChennaiRoute
   '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/admin': typeof AuthenticatedAdminRoute
@@ -142,6 +149,7 @@ export interface FileRoutesByTo {
   '/partners': typeof PartnersRoute
   '/reset-password': typeof ResetPasswordRoute
   '/salon-franchise-in-bangalore': typeof SalonFranchiseInBangaloreRoute
+  '/salon-franchise-in-chennai': typeof SalonFranchiseInChennaiRoute
   '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/admin': typeof AuthenticatedAdminRoute
@@ -162,6 +170,7 @@ export interface FileRoutesById {
   '/partners': typeof PartnersRoute
   '/reset-password': typeof ResetPasswordRoute
   '/salon-franchise-in-bangalore': typeof SalonFranchiseInBangaloreRoute
+  '/salon-franchise-in-chennai': typeof SalonFranchiseInChennaiRoute
   '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/_authenticated/admin': typeof AuthenticatedAdminRoute
@@ -182,6 +191,7 @@ export interface FileRouteTypes {
     | '/partners'
     | '/reset-password'
     | '/salon-franchise-in-bangalore'
+    | '/salon-franchise-in-chennai'
     | '/services'
     | '/sitemap.xml'
     | '/admin'
@@ -200,6 +210,7 @@ export interface FileRouteTypes {
     | '/partners'
     | '/reset-password'
     | '/salon-franchise-in-bangalore'
+    | '/salon-franchise-in-chennai'
     | '/services'
     | '/sitemap.xml'
     | '/admin'
@@ -219,6 +230,7 @@ export interface FileRouteTypes {
     | '/partners'
     | '/reset-password'
     | '/salon-franchise-in-bangalore'
+    | '/salon-franchise-in-chennai'
     | '/services'
     | '/sitemap.xml'
     | '/_authenticated/admin'
@@ -239,6 +251,7 @@ export interface RootRouteChildren {
   PartnersRoute: typeof PartnersRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
   SalonFranchiseInBangaloreRoute: typeof SalonFranchiseInBangaloreRoute
+  SalonFranchiseInChennaiRoute: typeof SalonFranchiseInChennaiRoute
   ServicesRoute: typeof ServicesRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   LocationsCoimbatoreRoute: typeof LocationsCoimbatoreRoute
@@ -325,6 +338,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SalonFranchiseInBangaloreRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/salon-franchise-in-chennai': {
+      id: '/salon-franchise-in-chennai'
+      path: '/salon-franchise-in-chennai'
+      fullPath: '/salon-franchise-in-chennai'
+      preLoaderRoute: typeof SalonFranchiseInChennaiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services': {
       id: '/services'
       path: '/services'
@@ -393,6 +413,7 @@ const rootRouteChildren: RootRouteChildren = {
   PartnersRoute: PartnersRoute,
   ResetPasswordRoute: ResetPasswordRoute,
   SalonFranchiseInBangaloreRoute: SalonFranchiseInBangaloreRoute,
+  SalonFranchiseInChennaiRoute: SalonFranchiseInChennaiRoute,
   ServicesRoute: ServicesRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   LocationsCoimbatoreRoute: LocationsCoimbatoreRoute,
