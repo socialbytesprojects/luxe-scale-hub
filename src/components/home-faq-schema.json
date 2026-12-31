@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What makes Jean Louis David one of the luxury salons in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jean Louis David brings French hairdressing heritage to India, combining French cutting techniques, professional haircare products, trained stylists, personalized consultations, and premium salon experiences to establish its presence in India's luxury salon segment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why choose Jean Louis David as a luxury salon in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jean Louis David offers French hairdressing expertise, personalized styling, premium haircare rituals, and professional salon services. Every appointment focuses on individual hair needs, personal style, and professional techniques."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What services does Jean Louis David offer in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jean Louis David offers professional hair and beauty services, including precision haircuts, balayage, global hair color, highlights, hair smoothing, bond-repair treatments, professional haircare rituals, styling, nail care, and wellness services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between a luxury salon and a regular salon in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A luxury salon in India focuses on personalized consultations, advanced hairstyling techniques, professional products, trained stylists, and a premium customer experience. Jean Louis David combines these elements with its French hairdressing methodology."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Jean Louis David follow French hairdressing techniques in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Jean Louis David follows its French hairdressing methodology, emphasizing precision cuts, personalized consultations, natural movement, and professional styling techniques."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which cities in India have Jean Louis David salons?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jean Louis David has salon locations in HSR Layout, Bengaluru; Thrissur, Kerala; and Coimbatore, Tamil Nadu. Visit the official website for the latest outlet information."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which professional haircare products are used at Jean Louis David?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jean Louis David offers professional haircare services using premium haircare products and treatments. Product availability may vary by salon location and service."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I book an appointment at Jean Louis David in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can explore Jean Louis David salon locations and contact the team through the official website at https://jeanlouisdavid.in/ to enquire about services and book an appointment."
+      }
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import homeFaqSchema from "@/components/home-faq-schema.json";
 import schemaMatrix from "@/components/schema-matrix.json";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
@@ -9,6 +10,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 export const Route = createFileRoute("/")({
   head: () => ({
     scripts: [
+      { type: "application/ld+json", children: JSON.stringify(homeFaqSchema) },
       { type: "application/ld+json", children: JSON.stringify(schemaMatrix.pages["/"]) },
     ],
     meta: [
