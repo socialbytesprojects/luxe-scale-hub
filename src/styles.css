@@ -64,31 +64,31 @@
 :root {
   --radius: 0.125rem;
   /* JLD Mocha Luxury brand tokens */
-  --noir: #3B2E24;               /* deep mocha — used for headings & dark bands */
-  --ivory: #F7F3EE;              /* cream — page background */
-  --beige: #E8DED4;              /* warm beige — alternating band */
-  --champagne: #B89F8A;          /* mocha accent (buttons, rules) */
-  --brown: #6E5A48;              /* soft taupe body text */
+  --noir: #3b2e24; /* deep mocha — used for headings & dark bands */
+  --ivory: #f7f3ee; /* cream — page background */
+  --beige: #e8ded4; /* warm beige — alternating band */
+  --champagne: #b89f8a; /* mocha accent (buttons, rules) */
+  --brown: #6e5a48; /* soft taupe body text */
 
-  --background: #F7F3EE;
-  --foreground: #3B2E24;
-  --card: #FFFFFF;
-  --card-foreground: #3B2E24;
-  --popover: #F7F3EE;
-  --popover-foreground: #3B2E24;
-  --primary: #6E5A48;
-  --primary-foreground: #F7F3EE;
-  --secondary: #E8DED4;
-  --secondary-foreground: #3B2E24;
-  --muted: #EFE8DF;
-  --muted-foreground: #6E5A48;
-  --accent: #DCC6A1;             /* light oak highlight */
-  --accent-foreground: #3B2E24;
+  --background: #f7f3ee;
+  --foreground: #3b2e24;
+  --card: #ffffff;
+  --card-foreground: #3b2e24;
+  --popover: #f7f3ee;
+  --popover-foreground: #3b2e24;
+  --primary: #6e5a48;
+  --primary-foreground: #f7f3ee;
+  --secondary: #e8ded4;
+  --secondary-foreground: #3b2e24;
+  --muted: #efe8df;
+  --muted-foreground: #6e5a48;
+  --accent: #dcc6a1; /* light oak highlight */
+  --accent-foreground: #3b2e24;
   --destructive: oklch(0.55 0.18 25);
   --destructive-foreground: oklch(0.97 0.012 80);
-  --border: #E4D9CB;
-  --input: #E4D9CB;
-  --ring: #B89F8A;
+  --border: #e4d9cb;
+  --input: #e4d9cb;
+  --ring: #b89f8a;
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -157,14 +157,21 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     font-family: var(--font-display);
     font-weight: 400;
     letter-spacing: -0.01em;
   }
 
-  .font-editorial { font-family: var(--font-editorial); }
-  .font-display { font-family: var(--font-display); }
+  .font-editorial {
+    font-family: var(--font-editorial);
+  }
+  .font-display {
+    font-family: var(--font-display);
+  }
 
   .eyebrow {
     font-family: var(--font-sans);
@@ -181,48 +188,205 @@
   }
 
   .btn-noir {
-    display: inline-flex; align-items: center; justify-content: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 1rem 2.25rem;
-    background: var(--noir); color: var(--ivory);
-    font-family: var(--font-sans); font-size: 0.72rem; font-weight: 500;
-    letter-spacing: 0.28em; text-transform: uppercase;
+    background: var(--noir);
+    color: var(--ivory);
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
     border: 1px solid var(--noir);
     transition: all 0.4s ease;
   }
-  .btn-noir:hover { background: var(--champagne); color: var(--ivory); border-color: var(--champagne); }
+  .btn-noir:hover {
+    background: var(--champagne);
+    color: var(--ivory);
+    border-color: var(--champagne);
+  }
 
   .btn-ghost {
-    display: inline-flex; align-items: center; justify-content: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 1rem 2.25rem;
-    background: transparent; color: var(--ivory);
-    font-family: var(--font-sans); font-size: 0.72rem; font-weight: 500;
-    letter-spacing: 0.28em; text-transform: uppercase;
+    background: transparent;
+    color: var(--ivory);
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
     border: 1px solid var(--ivory);
     transition: all 0.4s ease;
   }
-  .btn-ghost:hover { background: var(--ivory); color: var(--noir); }
+  .btn-ghost:hover {
+    background: var(--ivory);
+    color: var(--noir);
+  }
 
   .btn-gold {
-    display: inline-flex; align-items: center; justify-content: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 1rem 2.25rem;
-    background: var(--champagne); color: var(--ivory);
-    font-family: var(--font-sans); font-size: 0.72rem; font-weight: 500;
-    letter-spacing: 0.28em; text-transform: uppercase;
+    background: var(--champagne);
+    color: var(--ivory);
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
     border: 1px solid var(--champagne);
     transition: all 0.4s ease;
   }
-  .btn-gold:hover { background: transparent; color: var(--champagne); }
+  .btn-gold:hover {
+    background: transparent;
+    color: var(--champagne);
+  }
 }
 
 @keyframes fadeUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Coimbatore: editorial rhythm, scoped so other location pages stay unchanged. */
+.coimbatore-page {
+  color: var(--noir);
+}
+.coimbatore-container {
+  max-width: 1400px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+.coimbatore-section {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+.coimbatore-hero {
+  min-height: 760px;
+}
+.coimbatore-hero-shade {
+  background: linear-gradient(
+    90deg,
+    color-mix(in oklab, var(--noir) 92%, transparent) 0%,
+    color-mix(in oklab, var(--noir) 82%, transparent) 45%,
+    color-mix(in oklab, var(--noir) 32%, transparent) 100%
+  );
+}
+.coimbatore-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 3.5rem);
+  line-height: 1.12;
+  font-weight: 400;
+}
+.coimbatore-heading em {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+}
+.coimbatore-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.8;
+}
+.coimbatore-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 1rem 1.4rem;
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid;
+  min-height: 52px;
+  transition:
+    background-color 0.25s,
+    color 0.25s;
+}
+.coimbatore-button-light {
+  background: var(--ivory);
+  color: var(--noir);
+  border-color: var(--ivory);
+}
+.coimbatore-button-light:hover {
+  background: var(--beige);
+  border-color: var(--beige);
+}
+.coimbatore-button-dark {
+  background: var(--noir);
+  color: var(--ivory);
+  border-color: var(--noir);
+}
+.coimbatore-button-dark:hover {
+  background: var(--brown);
+  border-color: var(--brown);
+}
+.coimbatore-button-outline {
+  background: transparent;
+  color: var(--ivory);
+  border-color: color-mix(in oklab, var(--ivory) 70%, transparent);
+}
+.coimbatore-button-outline:hover {
+  background: var(--ivory);
+  color: var(--noir);
+}
+.coimbatore-text-link {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.7rem;
+  border-bottom: 1px solid var(--brown);
+  padding-block: 0.5rem;
+}
+.coimbatore-page a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+@media (max-width: 640px) {
+  .coimbatore-hero {
+    min-height: 740px;
+  }
+  .coimbatore-hero-shade {
+    background: color-mix(in oklab, var(--noir) 82%, transparent);
+  }
+  .coimbatore-button {
+    max-width: 100%;
+    letter-spacing: 0.06em;
+    padding-inline: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .coimbatore-button {
+    transition: none;
+  }
 }
 @keyframes slowZoom {
-  from { transform: scale(1.05); }
-  to { transform: scale(1.15); }
+  from {
+    transform: scale(1.05);
+  }
+  to {
+    transform: scale(1.15);
+  }
 }
 @layer utilities {
-  .animate-fade-up { animation: fadeUp 1.2s ease-out both; }
-  .animate-slow-zoom { animation: slowZoom 18s ease-in-out infinite alternate; }
+  .animate-fade-up {
+    animation: fadeUp 1.2s ease-out both;
+  }
+  .animate-slow-zoom {
+    animation: slowZoom 18s ease-in-out infinite alternate;
+  }
 }

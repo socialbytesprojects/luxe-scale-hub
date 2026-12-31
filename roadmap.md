@@ -13,3 +13,7 @@
 
 - [x] Apply the new schema matrix, matching the existing HSR URL and preserving page layouts.
 - [x] Verify page schema, breadcrumbs, shared organization details, and existing search tags.
+
+- [x] Redesign Coimbatore with all ten supplied sections and existing photography.
+- [x] Verify content, FAQs, booking/lookbook links, search schema, and desktop/mobile layout.
+- [ ] Exact Coimbatore salon map pin awaits the owner’s Google Maps link; show only the Saibaba Colony area meanwhile.

@@ -9,9 +9,20 @@ type SalonLocationPageProps = {
   address?: ReactNode;
   mapUrl?: string;
   mapEmbedUrl?: string;
+  children?: ReactNode;
 };
 
-export function SalonLocationPage({ title, region, image, imageAlt, address, mapUrl, mapEmbedUrl }: SalonLocationPageProps) {
+export function SalonLocationPage({
+  title,
+  region,
+  image,
+  imageAlt,
+  address,
+  mapUrl,
+  mapEmbedUrl,
+  children,
+}: SalonLocationPageProps) {
+  if (children) return <>{children}</>;
   return (
     <>
       <section className="relative bg-noir text-ivory pt-40 pb-16 md:pt-52 md:pb-20 overflow-hidden">
@@ -28,14 +39,20 @@ export function SalonLocationPage({ title, region, image, imageAlt, address, map
           </div>
           <div className="lg:col-span-4">
             <p className="eyebrow mb-4">— Visit us</p>
-            {address ? <address className="not-italic font-editorial text-2xl text-noir/85 leading-relaxed">{address}</address> : null}
+            {address ? (
+              <address className="not-italic font-editorial text-2xl text-noir/85 leading-relaxed">
+                {address}
+              </address>
+            ) : null}
             {mapUrl ? (
               <a href={mapUrl} target="_blank" rel="noopener noreferrer" className="btn-noir mt-6">
                 View on Google Maps
               </a>
             ) : null}
             <div className="mt-8">
-              <Link to="/contact" className="btn-gold">Book an appointment</Link>
+              <Link to="/contact" className="btn-gold">
+                Book an appointment
+              </Link>
             </div>
           </div>
         </div>
