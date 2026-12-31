@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import partnershipVideo from "@/assets/partnership.mp4.asset.json";
 import heroVideo from "@/assets/jld-hero.mp4.asset.json";
 import { SALONS } from "@/lib/salons";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -37,6 +38,7 @@ function Index() {
       <SalonGallery />
       <BrandIntroduction />
       <ServicesIntroduction />
+      <HomeFAQ />
       <InvestorCTA />
     </>
   );
@@ -476,6 +478,77 @@ function ServicesIntroduction() {
         <div className="mt-12 text-center">
           <Link to="/services" className="btn-noir inline-flex">Explore All Salon Services</Link>
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─────────────────────  HOME FAQ  ───────────────────── */
+const HOME_FAQS = [
+  {
+    question: "What makes Jean Louis David one of the luxury salons in India?",
+    answer:
+      "Jean Louis David brings over six decades of French hairdressing heritage to India. Founded in Paris in 1961, the brand combines French cutting techniques, international professional products, trained stylists, personalized consultations, and premium salon experiences to establish its presence in India's luxury salon segment.",
+  },
+  {
+    question: "Why choose Jean Louis David as a luxury salon in India?",
+    answer:
+      "Choosing Jean Louis David means experiencing French hairdressing expertise, personalized styling, premium haircare rituals, and international salon standards. Every appointment focuses on individual hair needs, personal style, and professional techniques.",
+  },
+  {
+    question: "What services does Jean Louis David offer in India?",
+    answer:
+      "Jean Louis David offers a range of professional hair and beauty services, including precision haircuts, balayage, global hair color, highlights, hair smoothing, bond-repair treatments, Kérastase rituals, styling, nail care, and wellness services.",
+  },
+  {
+    question: "What is the difference between a luxury salon and a regular salon in India?",
+    answer:
+      "A luxury salon in India focuses on personalized consultations, advanced hairstyling techniques, premium professional products, trained artists, and a more considered customer experience. Jean Louis David combines these elements with its established French hairdressing methodology.",
+  },
+  {
+    question: "Does Jean Louis David follow French hairdressing techniques in India?",
+    answer:
+      "Yes. Jean Louis David follows its French hairdressing methodology, emphasizing precision cuts, personalized consultations, natural movement, and consistent styling standards across its salon network.",
+  },
+  {
+    question: "Which cities in India have Jean Louis David salons?",
+    answer:
+      "Jean Louis David currently lists salon locations in HSR Layout, Bengaluru; Thrissur, Kerala; and Coimbatore, Tamil Nadu. Visit the outlets page for location details and appointment information.",
+  },
+  {
+    question: "Which professional haircare products are used at Jean Louis David?",
+    answer:
+      "Jean Louis David works with professional haircare brands including L'Oréal Professionnel, Kérastase, Olaplex, and K18 to support its hair coloring, styling, repair, and treatment services.",
+  },
+  {
+    question: "How can I book an appointment at Jean Louis David in India?",
+    answer:
+      "You can book an appointment through the official Jean Louis David India website by visiting the contact or appointment page. You can also contact the team at +91 89517 20423 for assistance.",
+  },
+];
+
+function HomeFAQ() {
+  return (
+    <section aria-labelledby="home-faq-title" className="bg-beige py-20 md:py-28">
+      <div className="mx-auto max-w-[1400px] px-6 md:px-10">
+        <div className="mb-12 max-w-3xl">
+          <p className="eyebrow mb-5">— FAQ</p>
+          <h2 id="home-faq-title" className="font-display text-4xl leading-[1.08] text-noir md:text-5xl lg:text-6xl">
+            Frequently Asked <em className="font-editorial italic text-champagne">Questions</em>
+          </h2>
+        </div>
+        <Accordion type="single" collapsible className="grid items-start gap-4 lg:grid-cols-2">
+          {HOME_FAQS.map((faq, index) => (
+            <AccordionItem key={faq.question} value={`home-faq-${index}`} className="border border-noir/10 bg-ivory px-6">
+              <AccordionTrigger className="py-6 text-left font-editorial text-xl leading-snug text-noir hover:no-underline md:text-2xl">
+                {faq.question}
+              </AccordionTrigger>
+              <AccordionContent className="font-editorial text-lg leading-relaxed text-noir/80 md:text-xl">
+                {faq.answer}
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+        </Accordion>
       </div>
     </section>
   );
